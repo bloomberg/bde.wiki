@@ -4,7 +4,7 @@ Supported Platforms
 GNU/Linux
 ---------
 
-BDE has been [built](https://github.com/bloomberg/bde/wiki/Building-BDE-On-GNU-Linux) and tested on the Linux distributions/versions listed below. In some cases, special steps are required to build on a
+BDE has been [built](https://github.com/bloomberg/bsl/wiki/Building-BDE-On-GNU-Linux) and tested on the Linux distributions/versions listed below. In some cases, special steps are required to build on a
 particular distribution or version; in those cases, they are noted along with that entry. Except where noted, BDE was built using the
 distribution's standard toolchain (compiler, linker, C++ standard library, etc.).
 
@@ -29,7 +29,7 @@ All distributions support **32-bit x86** and **64-bit x86_64**:
 Microsoft Windows
 -----------------
 
-BDE has been [built](https://github.com/bloomberg/bde/wiki/Building-BDE-On-Microsoft-Windows) and tested on various versions of Microsoft Windows. BDE requires Visual Studio 2010 or 
+BDE has been [built](https://github.com/bloomberg/bsl/wiki/Building-BDE-On-Microsoft-Windows) and tested on various versions of Microsoft Windows. BDE requires Visual Studio 2010 or 
 Visual Studio Express for C++ 2010. BDE supports both 32-bit x86 and 64-bit x86_64 operating systems, however
 Visual Studio Express has only been tested for 32-bit x86 builds.
 
@@ -44,13 +44,13 @@ Unix
 
 BDE has been built and tested on a number of Unix and Unix-derived platforms.
 
-* **[Apple Mac OS X](https://github.com/bloomberg/bde/wiki/Building-BDE-On-Mac-OS-X)** 10.6 64-bit x86_64 with Xcode 4.4, 10.8 64-bit x64_64 with Xcode 4.5
+* **[Apple Mac OS X](https://github.com/bloomberg/bsl/wiki/Building-BDE-On-Mac-OS-X)** 10.6 64-bit x86_64 with Xcode 4.4, 10.8 64-bit x64_64 with Xcode 4.5
 
-* **[FreeBSD](https://github.com/bloomberg/bde/wiki/Building-BDE-On-FreeBSD)** 8.3 and 9.0
+* **[FreeBSD](https://github.com/bloomberg/bsl/wiki/Building-BDE-On-FreeBSD)** 8.3 and 9.0
 
-* **[Solaris 10 (SunOS 5.10)](https://github.com/bloomberg/bde/wiki/Building-BDE-On-Oracle-Solaris)** on 64-bit SPARC with either Sun Studio 12 or GCC 4.3.x
+* **[Solaris 10 (SunOS 5.10)](https://github.com/bloomberg/bsl/wiki/Building-BDE-On-Oracle-Solaris)** on 64-bit SPARC with either Sun Studio 12 or GCC 4.3.x
 
-* **[IBM AIX 6.1](https://github.com/bloomberg/bde/wiki/Building-BDE-On-IBM-AIX)** 64-bit POWER with IBM XL C++ 10.1
+* **[IBM AIX 6.1](https://github.com/bloomberg/bsl/wiki/Building-BDE-On-IBM-AIX)** 64-bit POWER with IBM XL C++ 10.1
 
     Note: Building `bslstl_list` on IBM AIX currently requires `pmr21426`.
 

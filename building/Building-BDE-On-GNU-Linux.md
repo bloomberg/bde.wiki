@@ -113,7 +113,7 @@ On SLES 12, execute this command (this will require `root` privileges):
 ln -sf 4.7 /usr/include/c++/4.7.1
 ```
 
-There is an [open issue](https://github.com/bloomberg/bde/issues/1) in the BDE issue tracker to improve the BDE headers
+There is an [open issue](https://github.com/bloomberg/bsl/issues/1) in the BDE issue tracker to improve the BDE headers
 to accommodate this distribution.
 
 ___
