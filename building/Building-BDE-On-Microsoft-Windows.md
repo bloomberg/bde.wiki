@@ -1,0 +1,80 @@
+# Building BDE On Microsoft Windows #
+
+### Prerequisites ###
+
+* Visual Studio 2010 or Visual Studio Express for C++ 2010
+* Python 2.6.x - 2.7.x (required for `gyp`)
+
+## Building BDE ##
+
+The first step in building BDE is using `gyp` to generate a native build system; for Microsoft Windows, this will be a set of Visual
+Studio solution and project files. In the top-level directory of the BDE distribution, execute the following commands:
+
+```
+python tools\bde_gyp.py -G msvs_version=(2010|2012) [-D library=(static_library|shared_library)] [-D dbg_safe=(0|1)]
+```
+
+The -G parameter to the `bde_gyp.py` script tells it to generate Visual Studio project/solution files for a specific Visual Studio release.
+
+The optional parameters to the `bde_gyp.py` script are:
+
+* `library`
+
+    This controls whether the build system produces static libraries (`.lib` files) or shared libraries (`.dll` files).
+    The default is static libraries.
+
+    Note: The BDE build system is not currently capable of producing functional shared libraries.
+
+* `dbg_safe`
+
+    This controls whether Safe mode is enabled in the libraries. The default is non-Safe mode.
+
+Successful execution of this script will not produce any console output, but will create a Visual Studio solution file named
+`bde.sln` and some Visual Studio project files in the top-level directory of the BDE distribution.
+
+### Building with the Visual Studio IDE ###
+
+To actually build BDE, open the `bde.sln` file in Visual Studio. Once it is open, in the Solution Explorer, collapse the `groups` folder
+in order to reduce the number of projects displayed. This will make four projects visible at the end of the tree in the Solution Explorer:
+
+* `all`: Build the BDE libraries, tests, and execute the tests.
+* `all_libs`: Build the BDE libraries.
+* `all_tests_build`: Build the BDE libraries if needed, then build the tests.
+* `all_tests_run`: Execute the BDE tests. If the libraries or tests have not been built, this target may fail.
+
+To select a build configuration (see [Getting Started](Getting-Started)), use the drop-down menu in the Visual Studio toolbar.
+
+To build any of the listed projects, right-click on it and choose ```Build``` from the context menu.
+
+For an `all` or `all_tests_run` build, the BDE tests will be executed. If any test fails, it will be noted in the Visual Studio `Output` window.
+
+### Building from the command line ###
+
+```
+msbuild [/target:(all|all_libs|all_tests_build|all_tests_run)] [/p:Configuration=(Release|Debug)] bde.sln
+```
+
+The build targets available are:
+
+* `all`: Build the BDE libraries, tests, and execute the tests.
+* `all_libs`: Build the BDE libraries. This is the default target.
+* `all_tests_build`: Build the BDE libraries if needed, then build the tests.
+* `all_tests_run`: Execute the BDE tests. If the libraries or tests have not been built, this target may fail.
+
+In addition, a build configuration (see [Getting Started](Getting-Started)) can be selected by specifying
+the Configuration property. The default configuration is `Release`.
+
+For an `all` or `all_tests_run` build, the BDE tests will be executed. If any test fails, it will be noted in the console output.
+
+### Build Output ###
+
+The build process will create a number of subdirectories under `build` containing the build output:
+
+* `build/include`: This contains the BDE header files used for compiling programs to use BDE.
+* `build/Release`: For a `Release` configuration build, this directory contains the BDE tests (executable files with a `.t.exe` suffix).
+* `build/Release/lib`: For a `Release` configuration build, this directory contains the BDE libraries.
+* `build/Debug`: For a `Debug` configuration build, this directory contains the BDE tests (executable files with a `.t.exe` suffix).
+* `build/Debug/lib`: For a `Debug` configuration build, this directory contains the BDE libraries.
+
+___
+<a rel="license" href="http://creativecommons.org/licenses/by-sa/3.0/deed.en_US"><img alt="Creative Commons License" style="border-width:0" src="http://i.creativecommons.org/l/by-sa/3.0/80x15.png" /></a>&nbsp;&nbsp;<span xmlns:dct="http://purl.org/dc/terms/" href="http://purl.org/dc/dcmitype/Text" property="dct:title" rel="dct:type">BDE Wiki</span> by <a xmlns:cc="http://creativecommons.org/ns#" href="http://bloomberg.com/company" property="cc:attributionName" rel="cc:attributionURL">Bloomberg Finance L.P.</a> is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/3.0/deed.en_US">Creative Commons Attribution-ShareAlike 3.0 Unported License</a>.
