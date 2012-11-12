@@ -80,7 +80,7 @@ tests are allowed to run until they exit on their own.
 
 The build process will create a number of subdirectories under `build` containing the build output:
 
-* `build/include`: This contains the BSL header files used for compiling programs to use BDE.
+* `build/include`: This contains the BSL header files used for compiling programs to use BSL.
 * `build/Release`: For a `Release` configuration build, this directory contains the BSL tests (executable files with a `.t` suffix).
 * `build/Release/lib`: For a `Release` configuration build, this directory contains the BSL libraries.
 * `build/Debug`: For a `Debug` configuration build, this directory contains the BSL tests (executable files with a `.t` suffix).

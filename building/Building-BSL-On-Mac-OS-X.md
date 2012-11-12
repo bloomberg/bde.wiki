@@ -9,7 +9,7 @@ toolkit.
 
 ## Building BSL ##
 
-The first step in building BSL is using `gyp` to generate a native build system; for Mac OS X, this can be an Xcode project file or GNU Make style makefiles. In the top-level directory of the BDE distribution, execute the following command:
+The first step in building BSL is using `gyp` to generate a native build system; for Mac OS X, this can be an Xcode project file or GNU Make style makefiles. In the top-level directory of the BSL distribution, execute the following command:
 
 ```
 python tools/bde_gyp.py [-f make] [-D library=(static_library|shared_library)] [-D ABI_bits=(32|64)] [-D dbg_safe=(0|1)]
