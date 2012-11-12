@@ -1,7 +1,7 @@
 # Known Issues #
 
 In addition to any open issues in the [BSL issue
-tracker](https://github.com/bloomberg/bsl/issues),
+tracker](http://github.com/bloomberg/bsl/issues),
 below are some additional issues that may experienced on some
 platforms while building, testing or using BSL.
 
