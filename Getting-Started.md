@@ -28,17 +28,17 @@ configurations) enable additional debugging code in the libraries themselves. Se
 
 ## Building BDE ##
 
-* To build BDE on a supported GNU/Linux distribution, follow [these](Building-BDE-On-GNU-Linux) instructions.
+* To build BDE on a supported GNU/Linux distribution, follow [these](Building-BSL-On-GNU-Linux) instructions.
 
-* To build BDE on Microsoft Windows, follow [these](Building-BDE-On-Microsoft-Windows) instructions.
+* To build BDE on Microsoft Windows, follow [these](Building-BSL-On-Microsoft-Windows) instructions.
 
-* To build BDE on Apple Mac OS X, follow [these](Building-BDE-On-Mac-OS-X) instructions.
+* To build BDE on Apple Mac OS X, follow [these](Building-BSL-On-Mac-OS-X) instructions.
 
-* To build BDE on Oracle Solaris, follow [these](Building-BDE-On-Oracle-Solaris) instructions.
+* To build BDE on Oracle Solaris, follow [these](Building-BSL-On-Oracle-Solaris) instructions.
 
-* To build BDE on IBM AIX, follow [these](Building-BDE-On-IBM-AIX) instructions.
+* To build BDE on IBM AIX, follow [these](Building-BSL-On-IBM-AIX) instructions.
 
-* To build BDE on FreeBSD, follow [these](Building-BDE-On-FreeBSD) instructions.
+* To build BDE on FreeBSD, follow [these](Building-BSL-On-FreeBSD) instructions.
 
 ## Known Issues ##
 
