@@ -12,13 +12,13 @@ contributions to us through a Contributor License Agreement. This is a similar p
 and many other major open source projects, and in fact our CLAs are modeled on the Apache CLAs.
 
 If you are an individual contributor (the code you are contributing belongs to you, not to your employer or any other entity), then you need
-to complete and sign an [Individual Contributor License Agreement](cla/Individual-Contributor-License-Agreement-Version-1.0). After you have
+to complete and sign an [Individual Contributor License Agreement](Individual-Contributor-License-Agreement-Version-1.0). After you have
 signed this document, scan it (to a TIFF or PDF, not a JPEG) and email the scanned image to [open-tech@bloomberg.net](mailto:open-tech@bloomberg.net). We'll confirm the receipt of your CLA and once we've accepted it, you'll get an email from us with confirmation that your CLA has
 been approved.
 
 If you are a corporate contributor (an employee of an company or other organization that retains intellectual property rights in the code
 you have written (or will write) for BSL/BDE), your employer will need to complete and sign a
-[Corporate Contributor License Agreement](cla/Corporate-Contributor-License-Agreement-Version-1.0). Please send a link to this document to
+[Corporate Contributor License Agreement](Corporate-Contributor-License-Agreement-Version-1.0). Please send a link to this document to
 the relevant person in your organization, and have them sign the document. Once it has been signed, they'll need to scan it (to a TIFF or PDF,
 not a JPEG) and email the scanned image to [open-tech@bloomberg.net](mailto:open-tech@bloomberg.net). We'll confirm the receipt of their CLA
 and once we've accepted it, they'll get an email from us with confirmation that their CLA has been approved. After that is done, they can email
