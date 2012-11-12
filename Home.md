@@ -97,7 +97,7 @@ If you are interested in contributing to BSL itself, see [Contributing to BSL](C
 
 Future Plans
 ============
-BDE was started in 2001, and has been in production use for over a decade.
+Development of BDE began in 2001, and it has been in production use for over a decade.
 BSL is the lowest level BDE library, but as we review higher level libraries
 (ensuring they are up to date with our coding standards) additional libraries
 will be made available with an open-source license.  Some features of these
