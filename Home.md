@@ -93,7 +93,7 @@ discussion forums/mailing lists, continuous integration infrastructure, and we'l
 to begin building a knowledge base to help new users of BSL get started with their projects.
 
 In addition, we're excited to see what the community of developers who want to help improve and extend BSL can bring to the equation.
-If you are interested in contributing to BSL itself, see [Contributing to BSL](Contributing-to-BSL) to get started.
+If you are interested in contributing to BSL itself, see [Contributing to BSL](wiki/Contributing-to-BSL) to get started.
 
 Future Plans
 ============
