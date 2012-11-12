@@ -49,7 +49,7 @@ this branch as the target for pull requests to avoid mistaken merges into the ``
 
 After your pull request has been created, one of the BDE team developers will review it, and may ask you questions and comment on your changes
 in the GitHub issue associated with it. When they are satisfied that the code in the pull request is ready for further review and testing, it
-will be pulled into the internal development systems at Bloomberg, where will be thoroughly tested against a number of production platforms to
+will be pulled into the internal development systems at Bloomberg, where it will be thoroughly tested against a number of production platforms to
 ensure it does not cause any regressions or unexpected behavior. When this process is complete, the contribution will be merged to ```master```
 and your pull request will be closed. (Note that it will be closed, not merged, because it is intentionally targeted at the ```submissions``` branch).
 
