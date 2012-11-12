@@ -35,7 +35,7 @@ similar standards of quality.
 
 The Basic Standard Library
 --------------------------
-BSL (Basic Standard Library) provides a finely factored collection
+BSL provides a finely factored collection
 of tools that form the foundation for cross-platform component based
 development.  The library culminates in the implementation of several standard
 containers which take advantage of the features of the rest of BSL.
@@ -68,7 +68,7 @@ Getting Started
 The best place to get started is to read our introduction to building BSL and creating a
 `"Hello World"` application using that built library:
 
-* [Getting started](https://github.com/bloomberg/bsl/wiki/Getting-Started)
+* [Getting Started](https://github.com/bloomberg/bsl/wiki/Getting-Started)
 
 Some other introductory material includes:
 
