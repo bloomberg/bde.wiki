@@ -23,7 +23,7 @@ design, documentation, and testing
 (see [Mission Statement](https://github.com/bloomberg/bsl/wiki/Mission-Statement)). 
 Every component (i.e., `.h`/`.cpp` file-pair) provides thorough component, class, and
 method level documentation 
-(see [Online Library Documentation]())
+(see [Online Library Documentation](http://bloomberg.github.com/bsl))
 , including a compilable example for using that type.  Every component also
 has a thorough test-driver that tests every public method of that component 
 through a comprehensive range of input 
