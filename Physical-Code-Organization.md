@@ -1,6 +1,6 @@
 #Physical Code Organization
 
-The code in BDE is structured in three different levels of physical
+The code in BSL is structured in three different levels of physical
 aggregation:
 
  * Components          (e.g., `bsls_PlatformUtil`)
@@ -20,7 +20,7 @@ Design_ by John Lakos, published in 1996 by Addison-Wesley.
 
 ##Components
 
-A *component* is the lowest level of physical aggregation in the BDE code
+A *component* is the lowest level of physical aggregation in the BSL code
 base.  Each component consists of a header (`.h`) file and its (possibly
 near-empty) implementation (`.cpp`) file.  Associated with each component is
 a standalone test driver (`.t.cpp`) file.

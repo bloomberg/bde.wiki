@@ -1,9 +1,9 @@
-BDE (Beta)
+BSL (pre-release)
 ==========
 * [Online Library Documentation](http://bloomberg.github.com/bsl)
 * [Quick-Start Guide](https://github.com/bloomberg/bsl/wiki/Getting-Started)
 
-What is BDE?
+What is BSL?
 ============
 BDE (Basic Development Environment) is a set of C++ software libraries as 
 well as development tools and methodology.   Originally developed at 
@@ -16,9 +16,9 @@ standard library, particularly the container types, as well as a suite of
 system-utilities, meta-functions, and algorithms needed to build such 
 containers.
 
-Goals and Benefits of BDE
+Goals and Benefits of BSL
 =========================
-BDE aims to provide libraries that meet superior standards in terms of their
+BSL aims to provide libraries that meet superior standards in terms of their
 design, documentation, and testing
 (see [Mission Statement](https://github.com/bloomberg/bsl/wiki/Mission-Statement)). 
 Every component (i.e., `.h`/`.cpp` file-pair) provides thorough component, class, and
@@ -33,12 +33,12 @@ These libraries, along with the tools and methodology that accompany them,
 are meant to enable developers to create their own C++ software that meets 
 similar standards of quality.
 
-The BSL Library
----------------
-The BSL library (Basic Standard Library) provides a finely factored collection
+The Basic Standard Library
+--------------------------
+BSL (Basic Standard Library) provides a finely factored collection
 of tools that form the foundation for cross-platform component based
 development.  The library culminates in the implementation of several standard
-containers which take advantage of the features of the rest of the BSL library.
+containers which take advantage of the features of the rest of BSL.
 Some of the highlights of BSL include:
 
 * Support for runtime polymorphic memory allocators
@@ -65,21 +65,21 @@ Some of the highlights of BSL include:
 
 Getting Started
 ===============
-The best place to get started is to read our introduction to building BDE and creating a
+The best place to get started is to read our introduction to building BSL and creating a
 `"Hello World"` application using that built library:
 
 * [Getting started](https://github.com/bloomberg/bsl/wiki/Getting-Started)
 
 Some other introductory material includes:
 
-* The list of platforms on which BDE is supported can be found [here](https://github.com/bloomberg/bsl/wiki/Supported-Platforms)
+* The list of platforms on which BSL is supported can be found [here](https://github.com/bloomberg/bsl/wiki/Supported-Platforms)
 * Introduction to BDE [memory allocators](https://github.com/bloomberg/bsl/wiki/BDE-Allocator-model)
 * Introduction to the [physical organization of the libraries](https://github.com/bloomberg/bsl/wiki/physical-code-organization)
 * [BSL and STL](https://github.com/bloomberg/bsl/wiki/BSL-and-STL)
 * [Introduction to BDE Coding Standards](https://github.com/bloomberg/bsl/wiki/Introduction-to-BDE-Coding-Standards)
 
 One of the key elements of the BDE libraries is the extensive header
-(i.e., component-level) documentation. Doxygen for the BSL library can be
+(i.e., component-level) documentation. Doxygen for BSL can be
 found here: 
 [Online Library Documentation](http://bloomberg.github.com/bsl), 
 although the documentation in the headers themselves is intended for 

@@ -1,47 +1,47 @@
-# Getting Started with BDE #
+# Getting Started with BSL #
 
-### Obtaining the BDE source code ###
+### Obtaining the BSL source code ###
 
-There are two mechanisms available to obtain the BDE source code from GitHub: cloning the repository, and downloading a GitHub-produced snapshot
+There are two mechanisms available to obtain the BSL source code from GitHub: cloning the repository, and downloading a GitHub-produced snapshot
 (in a TAR or ZIP file).
 * Cloning the repository requires a local Git installation on your computer, but is otherwise a straightforward processs.
 
 * Downloading a snapshot can be done from the GitHub web interface. The file will have a very long name as GitHub includes the full SHA-1
 digest of the most recent commit included in the snapshot. When you unpack the file, the unpacking tool will probably create a subdirectory
-with this long name; while this is useful for keeping track of the specific code version in that directory, it can cause the BDE build process
+with this long name; while this is useful for keeping track of the specific code version in that directory, it can cause the BSL build process
 to fail (because the build system uses absolute paths and most operating systems have length limits on pathnames). If you choose this option,
 after unpacking the file you should rename the directory to a shorter name to avoid this problem.
 
 ### Build System ###
 
-BDE uses a meta build system called [Generate Your Projects](http://code.google.com/p/gyp), also known as `gyp`. This tool is used
+BSL uses a meta build system called [Generate Your Projects](http://code.google.com/p/gyp), also known as `gyp`. This tool is used
 to generate a native build system for the platform you choose to build on. It can generate GNU-style Makefiles, Visual Studio project files,
 Xcode project files and more.
 
 ### Build Configurations and Options ###
 
-BDE can be built in two configurations, Debug and Release. Debug configuration builds are unoptimized and include debugging symbols
+BSL can be built in two configurations, Debug and Release. Debug configuration builds are unoptimized and include debugging symbols
 in the resulting binaries. Release configuration builds are optimized and do not include debugging symbols.
 
-In addition, BDE has a build option called "Safe mode". Safe mode builds (which can be combined with either Debug or Release
+In addition, BSL has a build option called "Safe mode". Safe mode builds (which can be combined with either Debug or Release
 configurations) enable additional debugging code in the libraries themselves. See [this] page for more details on Safe mode.
 
-## Building BDE ##
+## Building BSL ##
 
-* To build BDE on a supported GNU/Linux distribution, follow [these](Building-BSL-On-GNU-Linux) instructions.
+* To build BSL on a supported GNU/Linux distribution, follow [these](Building-BSL-On-GNU-Linux) instructions.
 
-* To build BDE on Microsoft Windows, follow [these](Building-BSL-On-Microsoft-Windows) instructions.
+* To build BSL on Microsoft Windows, follow [these](Building-BSL-On-Microsoft-Windows) instructions.
 
-* To build BDE on Apple Mac OS X, follow [these](Building-BSL-On-Mac-OS-X) instructions.
+* To build BSL on Apple Mac OS X, follow [these](Building-BSL-On-Mac-OS-X) instructions.
 
-* To build BDE on Oracle Solaris, follow [these](Building-BSL-On-Oracle-Solaris) instructions.
+* To build BSL on Oracle Solaris, follow [these](Building-BSL-On-Oracle-Solaris) instructions.
 
-* To build BDE on IBM AIX, follow [these](Building-BSL-On-IBM-AIX) instructions.
+* To build BSL on IBM AIX, follow [these](Building-BSL-On-IBM-AIX) instructions.
 
-* To build BDE on FreeBSD, follow [these](Building-BSL-On-FreeBSD) instructions.
+* To build BSL on FreeBSD, follow [these](Building-BSL-On-FreeBSD) instructions.
 
 ## Known Issues ##
 
-See the [issue tracker](https://github.com/organizations/bloomberg/dashboard/issues) and the [Known Issues](Known-Issues) page for documentation of any known issues building, testing or using BDE on its supported platforms.
+See the [issue tracker](https://github.com/organizations/bloomberg/dashboard/issues) and the [Known Issues](Known-Issues) page for documentation of any known issues building, testing or using BSL on its supported platforms.
 ___
 <a rel="license" href="http://creativecommons.org/licenses/by-sa/3.0/deed.en_US"><img alt="Creative Commons License" style="border-width:0" src="http://i.creativecommons.org/l/by-sa/3.0/80x15.png" /></a>&nbsp;&nbsp;<span xmlns:dct="http://purl.org/dc/terms/" href="http://purl.org/dc/dcmitype/Text" property="dct:title" rel="dct:type">BSL Wiki</span> by <a xmlns:cc="http://creativecommons.org/ns#" href="http://bloomberg.com/company" property="cc:attributionName" rel="cc:attributionURL">Bloomberg Finance L.P.</a> is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/3.0/deed.en_US">Creative Commons Attribution-ShareAlike 3.0 Unported License</a>.
