@@ -87,18 +87,13 @@ reading on its own (without `doxygen`).
 
 Community Involvement
 =====================
-We hope to enlist the software developers who share our goals in extending
-the BDE libraries.  One of the key goals of these libraries is to
-maintain a high level quality and a high degree of *uniformity* in documentation,
-testing, and implementation, so contributors should read over the 
-[style conventions](http://github.com/bloomberg/bsl/wiki/Introduction-to-BDE-Coding-Standards) 
-used in the libraries, as well as the rigorous testing required for any changes.
+One of our goals in publishing BSL (and eventually BDE) is to encourage others to use these tools and adopt them
+in their software development processes. In the next few weeks, we'll be making various community tools available, including
+discussion forums/mailing lists, continuous integration infrastructure, and we'll be answering BSL questions on StackOverflow
+to begin building a knowledge base to help new users of BSL get started with their projects.
 
-Finally, note that the BDE libraries are in active use within Bloomberg, and we
-have just started to figure out how to cleanly accept contributions without
-breaking internal software that depends on these libraries.  We gratefully accept 
-contributions, though integration into an official release may take some 
-time as contributions move through our processes.
+In addition, we're excited to see what the community of developers who want to help improve and extend BSL can bring to the equation.
+If you are interested in contributing to BSL itself, see [Contributing to BSL](Contributing-to-BSL) to get started.
 
 Future Plans
 ============
