@@ -18,7 +18,7 @@ containers.
 
 Goals and Benefits of BSL
 =========================
-BSL aims to provide libraries that meet superior standards in terms of their
+BDE aims to provide libraries that meet superior standards in terms of their
 design, documentation, and testing
 (see [Mission Statement](http://github.com/bloomberg/bsl/wiki/Mission-Statement)). 
 Every component (i.e., `.h`/`.cpp` file-pair) provides thorough component, class, and
@@ -73,7 +73,7 @@ The best place to get started is to read our introduction to building BSL and cr
 Some other introductory material includes:
 
 * The list of platforms on which BSL is supported can be found [here](http://github.com/bloomberg/bsl/wiki/Supported-Platforms)
-* Introduction to BDE [memory allocators](http://github.com/bloomberg/bsl/wiki/BDE-Allocator-model)
+* Introduction to BSL[memory allocators](http://github.com/bloomberg/bsl/wiki/BDE-Allocator-model)
 * Introduction to the [physical organization of the libraries](http://github.com/bloomberg/bsl/wiki/physical-code-organization)
 * [BSL and STL](http://github.com/bloomberg/bsl/wiki/BSL-and-STL)
 * [Introduction to BDE Coding Standards](http://github.com/bloomberg/bsl/wiki/Introduction-to-BDE-Coding-Standards)
