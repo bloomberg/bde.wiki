@@ -13,13 +13,13 @@ and many other major open source projects, and in fact our CLAs are modeled on t
 
 If you are an individual contributor (the code you are contributing belongs to you, not to your employer or any other entity), then you need
 to complete and sign an [Individual Contributor License Agreement](Individual-Contributor-License-Agreement-Version-1.0). After you have
-signed this document, scan it (to a TIFF or PDF, not a JPEG) and email the scanned image to [open-tech@bloomberg.net](mailto:open-tech@bloomberg.net). We'll confirm the receipt of your ICLA and once we've accepted it, you'll get an email from us with confirmation that your ICLA has
+signed this document, scan it (to a TIFF, PNG or black-and-white PDF, not a JPEG) and email the scanned image to [open-tech@bloomberg.net](mailto:open-tech@bloomberg.net). We'll confirm the receipt of your ICLA and once we've accepted it, you'll get an email from us with confirmation that your ICLA has
 been approved.
 
 If you are a corporate contributor (an employee of a company or other organization that retains intellectual property rights in the code
 you have written, or will write, for BSL/BDE), your employer will need to complete and sign a
 [Corporate Contributor License Agreement](Corporate-Contributor-License-Agreement-Version-1.0). Please send a link to this document to
-the relevant person in your organization, and have them sign the document. Once it has been signed, they'll need to scan it (to a TIFF or PDF,
+the relevant person in your organization, and have them sign the document. Once it has been signed, they'll need to scan it (to a TIFF, PNG or black-and-white PDF,
 not a JPEG) and email the scanned image to [open-tech@bloomberg.net](mailto:open-tech@bloomberg.net). We'll confirm the receipt of their CCLA
 and once we've accepted it, they'll get an email from us with confirmation that their CCLA has been approved. After that is done, they can email
 us at the same address to let us know that you (and anyone else in your organization that wishes to contribute) are authorized to contribute
