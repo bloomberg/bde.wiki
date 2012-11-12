@@ -1,15 +1,15 @@
-# Building BDE On Solaris (SunOS) #
+# Building BSL On Solaris (SunOS) #
 
 ### Prerequisites ###
 
 * A working C++ toolchain, including compiler, preprocessor, linker, and C++ standard library. As noted on the
-[Supported Platforms](Supported-Platforms) page, BDE has only been tested with one version of Apple's Xcode development
+[Supported Platforms](Supported-Platforms) page, BSL has only been tested with one version of Apple's Xcode development
 toolkit.
 * Python 2.6.x - 2.7.x (required for `gyp`)
 
-## Building BDE ##
+## Building BSL ##
 
-The first step in building BDE is using `gyp` to generate a native build system; for Mac OS X, this can be an Xcode project file or GNU Make style makefiles. In the top-level directory of the BDE distribution, execute the following command:
+The first step in building BSL is using `gyp` to generate a native build system; for Mac OS X, this can be an Xcode project file or GNU Make style makefiles. In the top-level directory of the BDE distribution, execute the following command:
 
 ```
 python tools/bde_gyp.py [-f make] [-D library=(static_library|shared_library)] [-D ABI_bits=(32|64)] [-D dbg_safe=(0|1)]
@@ -43,13 +43,13 @@ project file.
 
 ### Building with the Xcode 4.5 IDE ###
 
-To actually build BDE, open the `bde.xcodeproj` file in Xcode. There will be a long list of schemes in the Scheme drop-down list,
+To actually build BSL, open the `bde.xcodeproj` file in Xcode. There will be a long list of schemes in the Scheme drop-down list,
 but the primary ones (the first four listed, which are for the 'bde' top-level project) are:
 
-* `all`: Build the BDE libraries, tests, and execute the tests.
-* `all_libs`: Build the BDE libraries. This is the default target.
-* `all_tests_build`: Build the BDE libraries if needed, then build the tests.
-* `all_tests_run`: Execute the BDE tests. If the libraries or tests have not been built, this target may fail.
+* `all`: Build the BSL libraries, tests, and execute the tests.
+* `all_libs`: Build the BSL libraries. This is the default target.
+* `all_tests_build`: Build the BSL libraries if needed, then build the tests.
+* `all_tests_run`: Execute the BSL tests. If the libraries or tests have not been built, this target may fail.
 
 To select one of them, just choose it from the Scheme drop-down list.
 
@@ -57,13 +57,13 @@ To start the build with the default build configuration (see [Getting Started](G
 'Product' menu. If you want to build a specific configuration, choose 'Build For' from the 'Product' menu, and then either 'Running'
 for a Release build or 'Testing' for a Debug build.
 
-For an `all` or `all_tests_run` build, the BDE tests will be executed. If any test fails, the error will be noted in the summary display
+For an `all` or `all_tests_run` build, the BSL tests will be executed. If any test fails, the error will be noted in the summary display
 at the top of the Xcode window, and the specific test failures can be seen in the navigator by clicking on the 'Shell script invocation error'
 message.
 
 ### Building from the command line with `xcodebuild` ###
 
-With the build system produced, BDE can be built using using the following command:
+With the build system produced, BSL can be built using using the following command:
 
 ```
 xcodebuild [-target (all|all_libs|all_tests_build|all_tests_run)] [-configuration (Debug|Release)]
@@ -71,21 +71,21 @@ xcodebuild [-target (all|all_libs|all_tests_build|all_tests_run)] [-configuratio
 
 The project targets available are:
 
-* `all`: Build the BDE libraries, tests, and execute the tests.
-* `all_libs`: Build the BDE libraries. This is the default target.
-* `all_tests_build`: Build the BDE libraries if needed, then build the tests.
-* `all_tests_run`: Execute the BDE tests. If the libraries or tests have not been built, this target may fail.
+* `all`: Build the BSL libraries, tests, and execute the tests.
+* `all_libs`: Build the BSL libraries. This is the default target.
+* `all_tests_build`: Build the BSL libraries if needed, then build the tests.
+* `all_tests_run`: Execute the BSL tests. If the libraries or tests have not been built, this target may fail.
 
 In addition, a build configuration (see [Getting Started](Getting-Started)) can be selected by specifying
 the `-configuration` parameter. The default configuration is `Release`.
 
-For an `all` or `all_tests_run` build, the BDE tests will be executed. If any test fails, the build process
+For an `all` or `all_tests_run` build, the BSL tests will be executed. If any test fails, the build process
 will stop at that point. If the build runs to completion and `xcodebuild` returns without an error, that indicates
-that all of the BDE tests passed.
+that all of the BSL tests passed.
 
 ### Building from the command line with `make` ###
 
-With the build system produced, BDE can be built using using the following commands:
+With the build system produced, BSL can be built using using the following commands:
 
 ```
 cd build
@@ -94,10 +94,10 @@ make [(all|all_libs|all_tests_build|all_tests_run)] [BUILDTYPE=(Release|Debug)] 
 
 The makefile targets available are:
 
-* `all`: Build the BDE libraries, tests, and execute the tests.
-* `all_libs`: Build the BDE libraries. This is the default target.
-* `all_tests_build`: Build the BDE libraries if needed, then build the tests.
-* `all_tests_run`: Execute the BDE tests. If the libraries or tests have not been built, this target may fail.
+* `all`: Build the BSL libraries, tests, and execute the tests.
+* `all_libs`: Build the BSL libraries. This is the default target.
+* `all_tests_build`: Build the BSL libraries if needed, then build the tests.
+* `all_tests_run`: Execute the BSL tests. If the libraries or tests have not been built, this target may fail.
 
 In addition, a build configuration (see [Getting Started](Getting-Started)) can be selected by specifying
 the `BUILDTYPE` variable. The default configuration is `Release`.
@@ -109,9 +109,9 @@ of any unit tests executed during the build process with, with '1' translated to
 
 By default, a Makefile driven build will use GCC to compile and link; if you wish to use Clang instead, specify ```CXX=clang++```.
 
-For an `all` or `all_tests_run` build, the BDE tests will be executed. If any test fails, the build process
+For an `all` or `all_tests_run` build, the BSL tests will be executed. If any test fails, the build process
 will stop at that point. If the build runs to completion and `make` returns without an error, that indicates
-that all of the BDE tests passed.
+that all of the BSL tests passed.
 
 If the build is being performed on a virtual machine that could experience unit test failures caused by the virtualization
 platform in use, specifying ```HOST=VM``` will cause any unit tests known to be affected to be skipped (such tests are
@@ -127,7 +127,7 @@ tests are allowed to run until they exit on their own.
 
 ### Xcode 4.5 ###
 
-Builds produced using GCC provided with Xcode 4.5 have been seen to fail a number of BDE's tests. This is true for both 32-bit and 64-bit builds.
+Builds produced using GCC provided with Xcode 4.5 have been seen to fail a number of BSL's tests. This is true for both 32-bit and 64-bit builds.
 Builds produced using Clang (also provided with Xcode 4.5) do not exhibit these problems.
 
 ___
