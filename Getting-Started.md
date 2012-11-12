@@ -4,7 +4,7 @@
 
 There are two mechanisms available to obtain the BSL source code from GitHub: cloning the repository, and downloading a GitHub-produced snapshot
 (in a TAR or ZIP file).
-* Cloning the repository requires a local Git installation on your computer, but is otherwise a straightforward processs.
+* Cloning the repository requires a local Git installation on your computer, but is otherwise a straightforward process.
 
 * Downloading a snapshot can be done from the GitHub web interface. The file will have a very long name as GitHub includes the full SHA-1
 digest of the most recent commit included in the snapshot. When you unpack the file, the unpacking tool will probably create a subdirectory
