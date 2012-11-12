@@ -16,8 +16,8 @@ to complete and sign an [Individual Contributor License Agreement](Individual-Co
 signed this document, scan it (to a TIFF or PDF, not a JPEG) and email the scanned image to [open-tech@bloomberg.net](mailto:open-tech@bloomberg.net). We'll confirm the receipt of your ICLA and once we've accepted it, you'll get an email from us with confirmation that your ICLA has
 been approved.
 
-If you are a corporate contributor (an employee of an company or other organization that retains intellectual property rights in the code
-you have written (or will write) for BSL/BDE), your employer will need to complete and sign a
+If you are a corporate contributor (an employee of a company or other organization that retains intellectual property rights in the code
+you have written, or will write, for BSL/BDE), your employer will need to complete and sign a
 [Corporate Contributor License Agreement](Corporate-Contributor-License-Agreement-Version-1.0). Please send a link to this document to
 the relevant person in your organization, and have them sign the document. Once it has been signed, they'll need to scan it (to a TIFF or PDF,
 not a JPEG) and email the scanned image to [open-tech@bloomberg.net](mailto:open-tech@bloomberg.net). We'll confirm the receipt of their CCLA
