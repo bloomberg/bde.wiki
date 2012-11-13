@@ -1,7 +1,7 @@
 BSL (pre-release)
 ==========
 * [Online Library Documentation](http://bloomberg.github.com/bsl)
-* [Quick-Start Guide](http://github.com/bloomberg/bsl/wiki/Getting-Started)
+* [Quick-Start Guide](wiki/Getting-Started)
 
 What is BSL?
 ============
@@ -20,14 +20,14 @@ Goals and Benefits of BSL
 =========================
 BDE aims to provide libraries that meet superior standards in terms of their
 design, documentation, and testing
-(see [Mission Statement](http://github.com/bloomberg/bsl/wiki/Mission-Statement)). 
+(see [Mission Statement](wiki/Mission-Statement)). 
 Every component (i.e., `.h`/`.cpp` file-pair) provides thorough component, class, and
 method level documentation 
 (see [Online Library Documentation](http://bloomberg.github.com/bsl))
 , including a compilable example for using that type.  Every component also
 has a thorough test-driver that tests every public method of that component 
 through a comprehensive range of input 
-(see [`bslstl_map.t.cpp`](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bslstl/bslstl_map.t.cpp)).
+(see [`bslstl_map.t.cpp`](blob/master/groups/bsl/bslstl/bslstl_map.t.cpp)).
 
 These libraries, along with the tools and methodology that accompany them, 
 are meant to enable developers to create their own C++ software that meets 
@@ -68,15 +68,15 @@ Getting Started
 The best place to get started is to read our introduction to building BSL and creating a
 `"Hello World"` application using that built library:
 
-* [Getting Started](http://github.com/bloomberg/bsl/wiki/Getting-Started)
+* [Getting Started](wiki/Getting-Started)
 
 Some other introductory material includes:
 
-* The list of platforms on which BSL is supported can be found [here](http://github.com/bloomberg/bsl/wiki/Supported-Platforms)
-* Introduction to BSL [memory allocators](http://github.com/bloomberg/bsl/wiki/BDE-Allocator-model)
-* Introduction to the [physical organization of the libraries](http://github.com/bloomberg/bsl/wiki/physical-code-organization)
-* [BSL and STL](http://github.com/bloomberg/bsl/wiki/BSL-and-STL)
-* [Introduction to BDE Coding Standards](http://github.com/bloomberg/bsl/wiki/Introduction-to-BDE-Coding-Standards)
+* The list of platforms on which BSL is supported can be found [here](wiki/Supported-Platforms)
+* Introduction to BSL [memory allocators](wiki/BDE-Allocator-model)
+* Introduction to the [physical organization of the libraries](wiki/physical-code-organization)
+* [BSL and STL](wiki/BSL-and-STL)
+* [Introduction to BDE Coding Standards](wiki/Introduction-to-BDE-Coding-Standards)
 
 One of the key elements of the BDE libraries is the extensive header
 (i.e., component-level) documentation. Doxygen for BSL can be

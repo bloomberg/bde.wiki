@@ -42,7 +42,7 @@ configurations) enable additional debugging code in the libraries themselves. Se
 
 ## Known Issues ##
 
-See the [issue tracker](http://github.com/bloomberg/bsl/issues) and the [Known Issues](Known-Issues) page for documentation of any known issues building, testing or using BSL on its supported platforms.
+See the [issue tracker](issues) and the [Known Issues](Known-Issues) page for documentation of any known issues building, testing or using BSL on its supported platforms.
 
 Question, Comments and Feedback
 ===============================

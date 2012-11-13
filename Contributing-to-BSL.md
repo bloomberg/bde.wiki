@@ -32,7 +32,7 @@ based system for electronically executing CLAs. Stay tuned on that front.
 
 We hope to enlist software developers who share our goals to extend the BDE libraries. One of the key goals of these libraries is to
 maintain a high level of quality and a high degree of uniformity in documentation, testing, and implementation, so contributors should
-read over the [style conventions](http://github.com/bloomberg/bsl/wiki/Introduction-to-BDE-Coding-Standards) used in the libraries, and in
+read over the [style conventions](wiki/Introduction-to-BDE-Coding-Standards) used in the libraries, and in
 addition should understand the rigorous testing required for all changes.
 
 ### Sending code contributions ###
