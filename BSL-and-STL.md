@@ -5,7 +5,7 @@
 The `bsl` package group provides containers (and other facilities) which
 parallel many of those in the Standard Template Library (STL), providing
 a C++03-compatible interface except for the allocator semantics (which
-follow the [scoped allocator model](allocators) instead).
+follow the [scoped allocator model](BDE-Allocator-model) instead).
 
 BSL provides implementations (in namespace `bsl` rather than `std`) for:
 
