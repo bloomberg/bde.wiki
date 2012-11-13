@@ -96,7 +96,7 @@ RHEL 5 includes Python 2.4.x, which is too old to be able to run `gyp` to genera
 ### Debian 5 ###
 
 Debian 5 includes Python 2.5, which does not support the syntax used in the run_unit_tests.py script (used to run BSL's unit tests). Python 2.6 can
-be installed by obtaining it from the Debian 6 repository, as follows:
+be installed by obtaining it from the Debian 6 repository, as follows (this process requires root privileges):
 
 * Add a line similar to the one below to /etc/apt/sources.list to enable the 'squeeze' repository. You may select any Debian mirror site
   you wish in the URL.
