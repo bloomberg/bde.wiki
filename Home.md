@@ -27,7 +27,7 @@ method level documentation
 , including a compilable example for using that type.  Every component also
 has a thorough test-driver that tests every public method of that component 
 through a comprehensive range of input 
-(see [`bslstl_map.t.cpp`](blob/master/groups/bsl/bslstl/bslstl_map.t.cpp)).
+(see [`bslstl_map.t.cpp`](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bslstl/bslstl_map.t.cpp)).
 
 These libraries, along with the tools and methodology that accompany them, 
 are meant to enable developers to create their own C++ software that meets 
