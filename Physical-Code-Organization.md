@@ -3,7 +3,7 @@
 The code in BSL is structured in three different levels of physical
 aggregation:
 
- * Components          (e.g., `bsls_PlatformUtil`)
+ * Components          (e.g., `bsls_platformutil`)
  * Packages            (e.g., `bsls`             )
  * Package Groups      (e.g., `bsl`              )
 
