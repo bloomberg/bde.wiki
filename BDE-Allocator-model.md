@@ -81,7 +81,7 @@ Using BDE Allocators
 
 Creating a Type that Uses `bslma::Allocator`
 --------------------------------------------
-If objects of a class allocate memory (or contain data members that do) then having all constructors of that class accept the address of a [`bslma::Allocator`](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bslma/bslma_allocator.h#L398) object as an argument allows its clients to control how those objects allocate memory. An example of this is provided by showing the creators of a [`Customer`]((http://github.com/bloomberg/bsl/blob/master/samples/customer/customer.h#L70)) class that stores the first and last names of a customer as `bsl::string` objects and the various account numbers of that customer using a `bsl::vector`:
+If objects of a class allocate memory (or contain data members that do) then having all constructors of that class accept the address of a [`bslma::Allocator`](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bslma/bslma_allocator.h#L398) object as an argument allows its clients to control how those objects allocate memory. An example of this is provided by showing the creators of a [`Customer`](http://github.com/bloomberg/bsl/blob/master/samples/customer/customer.h#L70) class that stores the first and last names of a customer as `bsl::string` objects and the various account numbers of that customer using a `bsl::vector`:
 
 ```c++
     Customer(bslma::Allocator *basicAllocator = 0);
