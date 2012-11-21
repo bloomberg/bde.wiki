@@ -105,6 +105,12 @@ be installed by obtaining it from the Debian 6 repository, as follows (this proc
   deb http://ftp.debian.org/debian squeeze main
   ```
 
+* Update the ```apt``` package indexes to take into account the additional repository.
+
+  ```
+  apt-get update
+  ```
+
 * Create an /etc/apt/preferences file, which will be used to ensure that ```apt``` prefers packages from the Debian 5 repository and does not
   upgrade your system to Debian 6.
 
