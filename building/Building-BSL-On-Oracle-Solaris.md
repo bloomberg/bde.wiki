@@ -13,10 +13,10 @@ The first step in building BSL is using `gyp` to generate a native build system;
 GNU Make makefiles. In the top-level directory of the BSL distribution, execute the following command:
 
 ```
-python tools/bde_gyp.py [-D library=(static_library|shared_library)] [-D ABI_bits=(32|64)] [-D dbg_safe=(0|1)]
+python tools/bsl_gyp.py [-D library=(static_library|shared_library)] [-D ABI_bits=(32|64)] [-D dbg_safe=(0|1)]
 ```
 
-The optional parameters to the `bde_gyp.py` script are:
+The optional parameters to the `bsl_gyp.py` script are:
 
 * `library`
 
