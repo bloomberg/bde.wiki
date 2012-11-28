@@ -17,10 +17,10 @@ The first step in building BSL is using `gyp` to generate a native build system;
 GNU Make makefiles. In the top-level directory of the BSL distribution, execute the following command:
 
 ```
-python tools/bde_gyp.py [-D library=(static_library|shared_library)] [-D ABI_bits=(32|64)] [-D dbg_safe=(0|1)]
+python tools/bsl_gyp.py [-D library=(static_library|shared_library)] [-D ABI_bits=(32|64)] [-D dbg_safe=(0|1)]
 ```
 
-The optional parameters to the `bde_gyp.py` script are:
+The optional parameters to the `bsl_gyp.py` script are:
 
 * `library`
 
@@ -91,7 +91,7 @@ The build process will create a number of subdirectories under `build` containin
 
 ### RHEL 5 ###
 
-RHEL 5 includes Python 2.4.x, which is too old to be able to run `gyp` to generate the BSL build system. Python 2.6 can be installed from the "Extra Packages for Enterprise Linux" (EPEL) repository to satisfy this requirement. In the command box above where ```bde_gyp.py``` is executed, the builder will need to execute the script using ```python26``` instead of just ```python```.
+RHEL 5 includes Python 2.4.x, which is too old to be able to run `gyp` to generate the BSL build system. Python 2.6 can be installed from the "Extra Packages for Enterprise Linux" (EPEL) repository to satisfy this requirement. In the command box above where ```bsl_gyp.py``` is executed, the builder will need to execute the script using ```python26``` instead of just ```python```.
 
 ### Debian 5 ###
 
@@ -130,7 +130,7 @@ be installed by obtaining it from the Debian 6 repository, as follows (this proc
   apt-get install -t 6.0* python2.6
   ```
 
-In the command box in the build instructions above where ```bde_gyp.py``` is executed, the builder will need to execute the script using ```python2.6```
+In the command box in the build instructions above where ```bsl_gyp.py``` is executed, the builder will need to execute the script using ```python2.6```
 instead of just ```python```.
 
 ### SUSE Linux Enterprise Server 11 and 12 ###
