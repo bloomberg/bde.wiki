@@ -11,12 +11,12 @@ The first step in building BSL is using `gyp` to generate a native build system;
 Studio solution and project files. In the top-level directory of the BSL distribution, execute the following commands:
 
 ```
-python tools\bde_gyp.py -G msvs_version=(2010|2012) [-D library=(static_library|shared_library)] [-D dbg_safe=(0|1)]
+python tools\bsl_gyp.py -G msvs_version=(2010|2012) [-D library=(static_library|shared_library)] [-D dbg_safe=(0|1)]
 ```
 
-The -G parameter to the `bde_gyp.py` script tells it to generate Visual Studio project/solution files for a specific Visual Studio release.
+The -G parameter to the `bsl_gyp.py` script tells it to generate Visual Studio project/solution files for a specific Visual Studio release.
 
-The optional parameters to the `bde_gyp.py` script are:
+The optional parameters to the `bsl_gyp.py` script are:
 
 * `library`
 
@@ -30,11 +30,11 @@ The optional parameters to the `bde_gyp.py` script are:
     This controls whether Safe mode is enabled in the libraries. The default is non-Safe mode.
 
 Successful execution of this script will not produce any console output, but will create a Visual Studio solution file named
-`bde.sln` and some Visual Studio project files in the top-level directory of the BSL distribution.
+`bsl.sln` and some Visual Studio project files in the top-level directory of the BSL distribution.
 
 ### Building with the Visual Studio IDE ###
 
-To actually build BSL, open the `bde.sln` file in Visual Studio. Once it is open, in the Solution Explorer, collapse the `groups` folder
+To actually build BSL, open the `bsl.sln` file in Visual Studio. Once it is open, in the Solution Explorer, collapse the `groups` folder
 in order to reduce the number of projects displayed. This will make four projects visible at the end of the tree in the Solution Explorer:
 
 * `all`: Build the BSL libraries, tests, and execute the tests.
@@ -51,7 +51,7 @@ For an `all` or `all_tests_run` build, the BSL tests will be executed. If any te
 ### Building from the command line ###
 
 ```
-msbuild [/target:(all|all_libs|all_tests_build|all_tests_run)] [/p:Configuration=(Release|Debug)] bde.sln
+msbuild [/target:(all|all_libs|all_tests_build|all_tests_run)] [/p:Configuration=(Release|Debug)] bsl.sln
 ```
 
 The build targets available are:
