@@ -12,10 +12,10 @@ toolkit.
 The first step in building BSL is using `gyp` to generate a native build system; for Mac OS X, this can be an Xcode project file or GNU Make style makefiles. In the top-level directory of the BSL distribution, execute the following command:
 
 ```
-python tools/bde_gyp.py [-f make] [-D library=(static_library|shared_library)] [-D ABI_bits=(32|64)] [-D dbg_safe=(0|1)]
+python tools/bsl_gyp.py [-f make] [-D library=(static_library|shared_library)] [-D ABI_bits=(32|64)] [-D dbg_safe=(0|1)]
 ```
 
-The optional parameters to the `bde_gyp.py` script are:
+The optional parameters to the `bsl_gyp.py` script are:
 
 * `-f make`
 
@@ -38,13 +38,13 @@ The optional parameters to the `bde_gyp.py` script are:
 
     This controls whether Safe mode is enabled in the libraries. The default is non-Safe mode.
 
-Successful execution of this script will not produce any console output, but will create a `bde.xcodeproj`
+Successful execution of this script will not produce any console output, but will create a `bsl.xcodeproj`
 project file.
 
 ### Building with the Xcode 4.5 IDE ###
 
-To actually build BSL, open the `bde.xcodeproj` file in Xcode. There will be a long list of schemes in the Scheme drop-down list,
-but the primary ones (the first four listed, which are for the 'bde' top-level project) are:
+To actually build BSL, open the `bsl.xcodeproj` file in Xcode. There will be a long list of schemes in the Scheme drop-down list,
+but the primary ones (the first four listed, which are for the 'bsl' top-level project) are:
 
 * `all`: Build the BSL libraries, tests, and execute the tests.
 * `all_libs`: Build the BSL libraries. This is the default target.
