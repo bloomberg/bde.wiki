@@ -76,7 +76,7 @@ The build process will create a number of subdirectories under `build` containin
 * `build/Debug`: For a `Debug` configuration build, this directory contains the BSL tests (executable files with a `.t.exe` suffix).
 * `build/Debug/lib`: For a `Debug` configuration build, this directory contains the BSL libraries.
 
-Question, Comments and Feedback
+Questions, Comments, and Feedback
 ===============================
 If you have questions, comments, suggestions for improvement or any other inquiries regarding BSL or this wiki, feel free to open an issue
 in the [issue tracker](issues).

@@ -8,7 +8,7 @@ to a superior level of quality, consistent with our organizing principles, and
 that every user of a software library should be entitled to receive software
 built to such standards.  Our goal is to provide an open-source distribution of
 such a software library -- to be used, to show how it can be done, and to
-enlist the help of other similarly minded software engineers in advancing a
+enlist the help of other like minded software engineers in advancing a
 world-class platform suitable for large-scale, industrial software product
 development.
 
@@ -29,7 +29,7 @@ product for sale. We are committed to the continuous stable extension of this
 library at the same superior level of quality, enhancing its utility, and
 thereby the productivity of its users.
 
-Question, Comments and Feedback
+Questions, Comments, and Feedback
 ===============================
 If you have questions, comments, suggestions for improvement or any other inquiries regarding BSL or this wiki, feel free to open an issue
 in the [issue tracker](issues).

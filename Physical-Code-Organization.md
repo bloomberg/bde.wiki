@@ -167,17 +167,15 @@ namespace).
 Our ability to aggregate components effectively is essential to our
 development process.  Packages are an important architectural entity, but
 alone are not sufficient for truly large development efforts.  If a package
-were our only means of physical aggregation then every component in each UOR
-would reside in the same namespace.  By introducing a third level of
+were our only means of physical aggregation then every component would reside
+in the same namespace.  By introducing a third level of
 aggregation -- the *package* *group* -- we facilitate the bundling of much
 larger quantities of physically similar logical content.
 
-A *package* *group* is an is an architecturally significant collection of
+A *package* *group* is an architecturally significant collection of
 packages, organized as a physically cohesive unit, and forming a *Unit of
 Release* (*UOR*) - all code within a package group is released atomically as
-a single library with all of its associated headers.  (Note that we also have
-smaller `UORs` called "Standalone Packages", but we're not releasing any of
-those in this phase -- we'll describe them later).
+a single library with all of its associated headers.
 
 A package group `G` depends *directly* on another unit of release (UOR) `U` if
 any package in `G` `#include`s any header from `U`.  Note that, by rule `1`
@@ -185,7 +183,7 @@ below, `G` must have declared a dependency on `U`.  (Note that in this release
 we have only one package group, `bsl`, and it has no other package groups on
 which to depend.  This rule will come into effect later on, as more parts of
 the system get released - all other package groups will depend (at least) on
-`bsl`.
+`bsl`.)
 
 ###Package Group Design Rules
 
@@ -205,7 +203,7 @@ characters that uniquely distinguish the package within its group.
       package names, thus helping to reduce the overall length of explicitly
       qualified names.
 
-Question, Comments and Feedback
+Questions, Comments, and Feedback
 ===============================
 If you have questions, comments, suggestions for improvement or any other inquiries regarding BSL or this wiki, feel free to open an issue
 in the [issue tracker](issues).

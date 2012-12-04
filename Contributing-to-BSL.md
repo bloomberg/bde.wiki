@@ -63,7 +63,7 @@ on these libraries. We gratefully accept contributions, though
 integration into an official release may take some time as
 contributions move through our processes.
 
-Question, Comments and Feedback
+Questions, Comments, and Feedback
 ===============================
 If you have questions, comments, suggestions for improvement or any other inquiries regarding BSL or this wiki, feel free to open an issue
 in the [issue tracker](issues).

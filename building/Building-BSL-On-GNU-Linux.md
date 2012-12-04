@@ -41,7 +41,7 @@ The optional parameters to the `bsl_gyp.py` script are:
 Successful execution of this script will not produce any console output, but will create a `build` subdirectory
 containing the generated build system.
 
-With the build system produced, BSL can be built using using the following commands:
+With the build system produced, BSL can be built using the following commands:
 
 ```
 cd build
@@ -60,7 +60,7 @@ the `BUILDTYPE` variable. The default configuration is `Release`.
 
 The makefiles will normally suppress the display of the commands being executed during the build, but if you wish
 to see them you can specify the ```V``` variable to do so. In addition, the ```V``` variable controls the verbosity
-of any unit tests executed during the build process with, with '1' translated to 'verbose' and '2' translated to
+of any unit tests executed during the build process with '1' translated to 'verbose' and '2' translated to
 'very verbose'.
 
 For an `all` or `all_tests_run` build, the BSL tests will be executed. If any test fails, the build process
@@ -73,7 +73,7 @@ listed in tools/test_filter.py).
 
 In some unusual situations one or more unit tests may appear to 'hang' (in other words, they do not run to completion). If this
 occurs on your system, you can force them to fail by including the ```TIMEOUT``` variable with a suitable timeout value (specified
-as a positive integer, in seconds). If a any single unit test case executes for the period of time specified by this variable, the test
+as a positive integer, in seconds). If any single unit test case executes for the period of time specified by this variable, the test
 will be killed and reported as a failure. Specifying a timeout of zero seconds has the same effect as not specifying a timeout;
 tests are allowed to run until they exit on their own.
 
@@ -156,7 +156,7 @@ ln -sf 4.7 /usr/include/c++/4.7.1
 There is an [open issue](issues/3) in the BSL issue tracker to improve the BSL headers
 to accommodate this distribution.
 
-Question, Comments and Feedback
+Questions, Comments, and Feedback
 ===============================
 If you have questions, comments, suggestions for improvement or any other inquiries regarding BSL or this wiki, feel free to open an issue
 in the [issue tracker](issues).

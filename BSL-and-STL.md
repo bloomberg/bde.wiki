@@ -2,7 +2,7 @@
 
 ##BSL's STL Compatibility and Interoperability
 
-The `bsl` package group provides containers (and other facilities) which
+The `bsl` package group provides containers (and other facilities) that
 parallel many of those in the Standard Template Library (STL), providing
 a C++03-compatible interface except for the allocator semantics (which
 follow the [scoped allocator model](BDE-Allocator-model) instead).
@@ -117,8 +117,8 @@ referred to as "Dual STL" mode:
     }
 ```
 
-Headers are also provided which "import" `std` components which aren't provided
-into namespace `bsl`.  For example, one could
+Headers are also provided which "import" `std` components that aren't provided
+in BSL into namespace `bsl`.  For example, one could
 
 ```c++
     #include <bsl_iostream.h>
@@ -158,7 +158,7 @@ in existing Bloomberg C++ code bases.
 
 The original standard library remains available via namespace `native_std`.
 
-Question, Comments and Feedback
+Questions, Comments, and Feedback
 ===============================
 If you have questions, comments, suggestions for improvement or any other inquiries regarding BSL or this wiki, feel free to open an issue
 in the [issue tracker](issues).

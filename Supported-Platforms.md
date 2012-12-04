@@ -54,7 +54,7 @@ BSL has been built and tested on a number of Unix and Unix-derived platforms.
 
     Note: Building `bslstl_list` on IBM AIX currently requires `pmr21426`.
 
-Question, Comments and Feedback
+Questions, Comments, and Feedback
 ===============================
 If you have questions, comments, suggestions for improvement or any other inquiries regarding BSL or this wiki, feel free to open an issue
 in the [issue tracker](issues).

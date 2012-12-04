@@ -13,7 +13,7 @@ software products.
 The BSL (Basic Standard Library), the first BDE library available with an 
 open-source license, provides implementations for portions of the C++ 
 standard library, particularly the container types, as well as a suite of
-system-utilities, meta-functions, and algorithms needed to build such 
+system utilities, meta-functions, and algorithms needed to build such 
 containers.
 
 Goals and Benefits of BSL
@@ -21,8 +21,8 @@ Goals and Benefits of BSL
 BDE aims to provide libraries that meet superior standards in terms of their
 design, documentation, and testing
 (see [Mission Statement](wiki/Mission-Statement)). 
-Every component (i.e., `.h`/`.cpp` file-pair) provides thorough component, class, and
-method level documentation 
+Every component (i.e., `.h`/`.cpp` file pair) provides thorough component-, class-, and
+method-level documentation 
 (see [Online Library Documentation](http://bloomberg.github.com/bsl))
 , including a compilable example for using that type.  Every component also
 has a thorough test-driver that tests every public method of that component 
@@ -36,9 +36,9 @@ similar standards of quality.
 The Basic Standard Library
 --------------------------
 BSL provides a finely factored collection
-of tools that form the foundation for cross-platform component based
+of tools that form the foundation for cross-platform component-based
 development.  The library culminates in the implementation of several standard
-containers which take advantage of the features of the rest of BSL.
+containers that take advantage of the features of the rest of BSL.
 Some of the highlights of BSL include:
 
 * Support for runtime polymorphic memory allocators
@@ -47,9 +47,9 @@ Some of the highlights of BSL include:
     * Provides facilities for testing memory allocation.
     * (see `bslma`)
 
-* Enhanced type-trait support and trait-aware container facilities (see bslmf)
+* Enhanced type trait support and trait-aware container facilities (see bslmf)
 
-    * Provides for efficient move-semantics (similar to to C++11 move-semantics)
+    * Provides for efficient move semantics (similar to to C++11 move-semantics)
     * (see `blsmf`)
 
 * Support for defensive programming through a configurable assert facility
@@ -106,14 +106,14 @@ additional libraries include:
 * Additional concrete allocator implementations.
 * Date, time, and calendar types.
 * Cross-platform multi-threading & synchronization primitives.
-* Efficient thread-pools, event schedulers, and thread-safe container types.
+* Efficient thread pools, event schedulers, and thread-safe container types.
 * Network channel pools and session pools.
 * Logging infrastructure.
 
 Our immediate focus is an extended a date (and time) facility along with
 additional memory-allocators, which we aim to provide in 2013.
 
-Question, Comments and Feedback
+Questions, Comments, and Feedback
 ===============================
 If you have questions, comments, suggestions for improvement or any other inquiries regarding BSL or this wiki, feel free to open an issue
 in the [issue tracker](issues).

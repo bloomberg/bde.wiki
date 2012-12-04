@@ -1,14 +1,39 @@
+#BDE Allocator Model
+
 This document provides information about the BDE allocator model, the rationale for its use, the available concrete allocators, and relevant code examples.
 
 Why Use Allocators?
 ===================
-Allocators were originally introduced into STL to provide containers an abstraction for the different pointer types on the Intel architecture (such as near and far pointers).  After the C++ standard (section 20.1.5 of the 1998 standard) specified the requirements on an allocator type that use was rendered obsolete.  But the standard also specified that all standard containers be parameterized on an allocator type that provides users greater control over the memory usage of individual objects and allows an application to control from where that memory comes (for example: stack, heap, shared memory etc) and how it is distributed. By using allocators, an application can ensure efficient memory usage by reducing the number of distinct calls to global operators `new` and `delete` (and functions `std::malloc` and `std::free`).
+Allocators were originally introduced into STL to provide containers an abstraction for the different pointer types on the Intel architecture (such as near and far pointers).  After the C++ standard (section 20.1.5 of the 1998 standard) specified the requirements on an allocator type that use was rendered obsolete.  But the standard also specified that all standard containers be parameterized on an allocator type that provides users greater control over the memory usage of individual objects and allows an application to control from where that memory comes (for example: stack, heap, shared memory, etc.) and how it is distributed. By using allocators, an application can ensure efficient memory usage by reducing the number of distinct calls to global operators `new` and `delete` (and functions `std::malloc` and `std::free`).
 
 Rationale for the BDE Allocator Model
 =====================================
-Although C++ standard allocators provide users great control on how containers can allocate memory having a templated allocator argument introduces other problems.  Two containers instantiated with different allocator types refer to different types making interoperability between them difficult and limiting the allocator type to a per-class (as opposed to a per-instance) basis.  The standard's requirement of a templated allocator type is limited to containers and does not address other user-defined types that allocate memory.  Although users can augment their types to take a templated allocator type such use is likely to be tedious and to result in significant object code increase.  Finally, the standard is unclear with regards to the copy semantics of stateful allocators.
+Although C++ standard allocators provide users great control on how
+containers can allocate memory, having a templated allocator argument
+introduces other problems.  Two containers instantiated with different
+allocator types refer to different types making interoperability
+between them difficult and limiting the allocator type to a per-class
+(as opposed to a per-instance) basis.  The standard's requirement of a
+templated allocator type is limited to containers and does not address
+other user-defined types that allocate memory.  Although users can
+augment their types to take a templated allocator type, such use is
+likely to be tedious and to result in significant object code size
+increase.  Finally, the standard is unclear with regards to the copy
+semantics of stateful allocators.
 
-The BDE allocator model provides a solution to these issues.  BDE provides an allocator [*protocol*](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bsldoc/bsldoc_glossary.h#L177) and concrete allocator implementations that can be passed as constructor arguments (not as template parameters) to all objects that allocate memory.  The type of an object is unaffected by the passed-in allocator and the user has full control over the scope of an allocator instance.  As the model specifies a [*protocol*](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bsldoc/bsldoc_glossary.h#L177) it is easier to create concrete implementations and use them.  The allocator model requires all elements (data members) of a container (object) to use the same allocator as the container (object).  Also the allocator is not transferred on copy construction.
+The BDE allocator model provides a solution to these issues.  BDE
+provides an allocator
+[*protocol*](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bsldoc/bsldoc_glossary.h#L177)
+and concrete allocator implementations that can be passed as
+constructor arguments (not as template parameters) to all objects that
+allocate memory.  The type of an object is unaffected by the passed-in
+allocator and the user has full control over the scope of an allocator
+instance.  As the model specifies a
+[*protocol*](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bsldoc/bsldoc_glossary.h#L177),
+it is easier to create concrete implementations and use them.  The
+allocator model requires all elements (data members) of a container
+(object) to use the same allocator as the container (object).  Also,
+the allocator is not transferred on copy construction.
 
 For further information on the rationale refer to this [paper](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2005/n1850.pdf).
 
@@ -34,7 +59,7 @@ About `bslma::Allocator`
         // behavior is undefined unless 'address' was allocated using this
         // allocator object and has not already been deallocated.
 ```
-The [`bslma_allocator`](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bslma/bslma_allocator.h) component also provides overloaded global operator [`new`](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bslma/bslma_allocator.h#L502) that allows convenient construction of objects using a [`bslma::Allocator`](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bslma/bslma_allocator.h#L398) object. Although an overloaded global operator [`delete`](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bslma/bslma_allocator.h#L530) is supplied in [`bslma_allocator`](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bslma/bslma_allocator.h) it is solely for the compiler to invoke in the event an exception is thrown during a failed construction, and users should call the [`deleteObject`](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bslma/bslma_allocator.h#L444) method instead to destroy an object and deallocate its memory.  A code snippet showing the syntax of these methods is provided below:
+The [`bslma_allocator`](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bslma/bslma_allocator.h) component also provides overloaded global operator [`new`](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bslma/bslma_allocator.h#L502) that allows convenient construction of objects using a [`bslma::Allocator`](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bslma/bslma_allocator.h#L398) object. Although an overloaded global operator [`delete`](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bslma/bslma_allocator.h#L530) is supplied in [`bslma_allocator`](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bslma/bslma_allocator.h), it is solely for the compiler to invoke in the event an exception is thrown during a failed construction, and users should call the [`deleteObject`](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bslma/bslma_allocator.h#L444) method instead to destroy an object and deallocate its memory.  A code snippet showing the syntax of these methods is provided below:
 
 ```c++
     template <typename TYPE>
@@ -50,7 +75,7 @@ The [`bslma_allocator`](http://github.com/bloomberg/bsl/blob/master/groups/bsl/b
 
 A larger example of how to use this syntax is [here](http://github.com/bloomberg/bsl/blob/master/samples/object_pool/objectpool.h#L106).
 
-Each BDE class that allocates memory requires an allocator at construction.  This allocator argument provides clients fine-grained control over the memory usage of individual objects by substituting the default allocator with an object-specific alternative.  Because the protocol is public, clients can write their own, customized allocator classes, and use those customer allocators with the BDE classes.
+Each BDE class that allocates memory requires an allocator at construction.  This allocator argument provides clients fine-grained control over the memory usage of individual objects by substituting the default allocator with an object-specific alternative.  Because the protocol is public, clients can write their own, customized allocator classes, and use those customized allocators with the BDE classes.
 
 Allocator Instances
 ===================
@@ -74,7 +99,7 @@ Three derived allocators are provided in the [`bslma`](http://github.com/bloombe
 
 * [`TestAllocator`](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bslma/bslma_testallocator.h#L299): This class provides an instrumented memory allocator that uses global functions `std::malloc` and `std::free` for allocations and deallocations, respectively. Instances of this class allow users to track memory usage and test the allocation behavior of objects. Refer to the [`bslma_testallocator`](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bslma/bslma_testallocator.h) component for more information.
 
-We plan to provide additional useful allocator implementations (e.g., an arena allocator called a "buffered sequential allocator") in the future in higher-level libraries.
+We plan to provide additional allocator implementations (e.g., an arena allocator called a "buffered sequential allocator") in the future in higher-level libraries.
 
 Using BDE Allocators
 ====================
@@ -130,7 +155,7 @@ The constructor implementations of `Customer` would simply forward the `basicAll
 
 All BSL containers, including `bsl::string` and `bsl::vector`, accept a [`bslma::Allocator`](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bslma/bslma_allocator.h#L398) constructor argument.
 
-Since the `Customer` class contains members that allocate memory it can associate the `UsesBslmaAllocator` trait defined in the [`bslma`](http://github.com/bloomberg/bsl/tree/master/groups/bsl/bslma) package to programmatically inform templated code that it uses an allocator as follows:
+Since the `Customer` class contains members that allocate memory, it can associate the `UsesBslmaAllocator` trait defined in the [`bslma`](http://github.com/bloomberg/bsl/tree/master/groups/bsl/bslma) package to programmatically inform templated code that it uses an allocator as follows:
 
 ```c++
     // TRAITS
@@ -170,7 +195,7 @@ For further details refer to the `bslma_usesbslmaallocator` component. A complet
 
 Implementing a Customized Allocator
 -----------------------------------
-Since [`bslma::Allocator`](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bslma/bslma_allocator.h#L398) is a protocol, users can create their own concrete implementations for object-specific situations.  A complete example of a concrete implementation that allocates memory from a user-supplied static buffer and reverts to an allocator specified at construction if that buffer is exhausted is provided [here](http://github.com/bloomberg/bsl/blob/master/samples/buffer_allocator/bufferallocator.h).
+Since [`bslma::Allocator`](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bslma/bslma_allocator.h#L398) is a protocol, users can create their own concrete implementations for object-specific situations.  A complete example of a concrete implementation that allocates memory from a user-supplied buffer and reverts to an allocator specified at construction if that buffer is exhausted is provided [here](http://github.com/bloomberg/bsl/blob/master/samples/buffer_allocator/bufferallocator.h).
 
 Using Allocating Types with Containers
 --------------------------------------
@@ -178,7 +203,7 @@ Often objects that allocate memory are stored within standard containers. To all
 
 Testing Types That Allocate Memory
 ----------------------------------
-The [`bslma::TestAllocator`](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bslma/bslma_testallocator.h#L299) provides an instrumented allocator that can be used to track various aspects of the memory allocated from it.  The [`bslma_testallocator`](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bslma/bslma_testallocator.h) also provides macros that can be used to ensure the exception-safety of classes.
+The [`bslma::TestAllocator`](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bslma/bslma_testallocator.h#L299) provides an instrumented allocator that can be used to track various aspects of the memory allocated from it.  The [`bslma_testallocator`](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bslma/bslma_testallocator.h) component also provides macros that can be used to ensure the exception-safety of classes.
 
 Other Useful Components
 =======================
@@ -189,7 +214,7 @@ Miscellaneous
 
 Alignment
 ---------
-Alignment of an address in memory refers to the relative position of that address with respect to specific (hardware-imposed) boundaries within the memory space. An address can be said to be on a one-byte boundary, a two-byte boundary, a four-byte boundary, or an eight-byte boundary depending on whatever 1, 2, 4, or 8 is the largest integer that evenly divides the numerical value if that address. Refer to the [`bsls_alignment`](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bsls/bsls_alignment.h) component for further details on the memory alignment strategies supported.
+Alignment of an address in memory refers to the relative position of that address with respect to specific (hardware-imposed) boundaries within the memory space. An address can be said to be on a one-byte boundary, a two-byte boundary, a four-byte boundary, or an eight-byte boundary depending on whatever 1, 2, 4, or 8 is the largest integer that evenly divides the numerical value of that address. Refer to the [`bsls_alignment`](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bsls/bsls_alignment.h) component for further details on the memory alignment strategies supported.
 
 Normally, programmers needn't worry about alignment for dynamically allocated memory. The runtime system's operator `new` is required by the C++ standard to return memory blocks beginning at maximally-aligned addresses. All the BSL allocators similarly return memory that is maximally-aligned, and allocators
 that return addresses that are "naturally aligned" (and therefore would be more efficient) are planned for subsequent releases.
@@ -198,17 +223,17 @@ Note that "alignment", as used by BDE components, does not deal with page bounda
 
 Swap
 ----
-When implementing the `swap` method classes whose objects store allocators should not exchange their respective allocators.  The `swap` method is completed in constant time only if the allocators of the objects being swapped compare equal.
+When implementing the `swap` method, classes whose objects store allocators should not exchange their respective allocators.  A invocation of the `swap` method is completed in constant time only if the allocators of the objects being swapped compare equal.
 
 Returning objects that allocate memory by-value
 -----------------------------------------------
-If an object that allocates memory is returned by-value then care must be taken to ensure that the allocator passed to that value outlives that object itself.  With the return value optimization returning by-value could result in objects referring to destroyed allocator instances.  When returning objects that allocate by-value it is generally a good idea to use the default allocator.
+If an object that allocates memory is returned by-value then care must be taken to ensure that the allocator passed to that value outlives that object itself.  With the return value optimization, returning by-value could result in objects referring to destroyed allocator instances.  When returning objects that allocate by-value it is generally a good idea to use the default allocator.
 
 Thread-Safety
 -------------
 All [`bslma`](http://github.com/bloomberg/bsl/tree/master/groups/bsl/bslma/doc/bslma.txt) allocators (except the [`bslma::TestAllocator`] (http://github.com/bloomberg/bsl/blob/master/groups/bsl/bslma/bslma_testallocator.h#L299)) are [*fully thread-safe*](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bsldoc/bsldoc_glossary.h#L121).
 
-Question, Comments and Feedback
+Questions, Comments, and Feedback
 ===============================
 If you have questions, comments, suggestions for improvement or any other inquiries regarding BSL or this wiki, feel free to open an issue
 in the [issue tracker](issues).

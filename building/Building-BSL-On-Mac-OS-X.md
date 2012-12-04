@@ -63,7 +63,7 @@ message.
 
 ### Building from the command line with `xcodebuild` ###
 
-With the build system produced, BSL can be built using using the following command:
+With the build system produced, BSL can be built using the following command:
 
 ```
 xcodebuild [-target (all|all_libs|all_tests_build|all_tests_run)] [-configuration (Debug|Release)]
@@ -85,7 +85,7 @@ that all of the BSL tests passed.
 
 ### Building from the command line with `make` ###
 
-With the build system produced, BSL can be built using using the following commands:
+With the build system produced, BSL can be built using the following commands:
 
 ```
 cd build
@@ -104,7 +104,7 @@ the `BUILDTYPE` variable. The default configuration is `Release`.
 
 The makefiles will normally suppress the display of the commands being executed during the build, but if you wish
 to see them you can specify the ```V``` variable to do so. In addition, the ```V``` variable controls the verbosity
-of any unit tests executed during the build process with, with '1' translated to 'verbose' and '2' translated to
+of any unit tests executed during the build process with '1' translated to 'verbose' and '2' translated to
 'very verbose'.
 
 By default, a Makefile driven build will use GCC to compile and link; if you wish to use Clang instead, specify ```CXX=clang++```.
@@ -119,7 +119,7 @@ listed in tools/test_filter.py).
 
 In some unusual situations one or more unit tests may appear to 'hang' (in other words, they do not run to completion). If this
 occurs on your system, you can force them to fail by including the ```TIMEOUT``` variable with a suitable timeout value (specified
-as a positive integer, in seconds). If a any single unit test case executes for the period of time specified by this variable, the test
+as a positive integer, in seconds). If any single unit test case executes for the period of time specified by this variable, the test
 will be killed and reported as a failure. Specifying a timeout of zero seconds has the same effect as not specifying a timeout;
 tests are allowed to run until they exit on their own.
 
@@ -130,7 +130,7 @@ tests are allowed to run until they exit on their own.
 Builds produced using GCC provided with Xcode 4.5 have been seen to fail a number of BSL's tests. This is true for both 32-bit and 64-bit builds.
 Builds produced using Clang (also provided with Xcode 4.5) do not exhibit these problems.
 
-Question, Comments and Feedback
+Questions, Comments, and Feedback
 ===============================
 If you have questions, comments, suggestions for improvement or any other inquiries regarding BSL or this wiki, feel free to open an issue
 in the [issue tracker](issues).

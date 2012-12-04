@@ -13,11 +13,11 @@ and implementation requirements, which make it highly interoperable, and give
 clients a uniform, predictable look-and-feel.  The rules cover many aspects of
 software development (e.g., how to name and order things, documentation
 requirements, testing concerns); and address concerns at many levels (e.g.,
-the relation of components within a package, the organization of classes
+the relationship of components within a package, the organization of classes
 within a component, the design of interfaces for class methods, the layout of
 code within the implementation, the phrasing within function documentation,
 the commenting of class data members).  The rules cover both "logical design"
-(how to define useful classes, functions, and, data) and also what we call
+(how to define useful classes, functions, and data) and also what we call
 "physical design" (how to effectively partition software into files and
 libraries), a critical aspect of software engineering that is all too often
 *not* given formal consideration.
@@ -34,7 +34,7 @@ authoritative reference for developers creating software for our libraries.
 Developers should also seek out the exemplar components in the BDE libraries
 for "live" examples showing these rules applied in practice.
 
-The coding Standards document will also be vital to developers contributing to
+The coding standards document will also be vital to developers contributing to
 the suite of BDE software tools that help create BDE software, and help check
 software compliance with our rules.  Note that the coding standard assigns
 numbers to rules, and that those values can be cited to clarify error and
@@ -47,7 +47,7 @@ standard.
 
 The Component
 -------------
-The "component", the unit of both logical and physical design of is defined
+The "component", the unit of both logical and physical design is defined
 very early in the coding standard.  Speaking very roughly, a component is a
 `.h`/`.cpp`-file pair that satisfies four fundamental properties (see the
 2nd rule in the "Component Design Rules" 
@@ -55,7 +55,7 @@ very early in the coding standard.  Speaking very roughly, a component is a
 
 This early material also addresses when a developer should house more than one
 class within a component, how those classes must be named, and in what
-namespaces they must be defined.  The relationship of component to its package
+namespaces they must be defined.  The relationship of a component to its package
 and packages to their package groups are also detailed.
 
 Source File Organization
@@ -84,7 +84,7 @@ following order:
  1. what the function does,
  2. what it returns,
  3. any other essential behavior,
- 4. and conditions leading to undefined behavior, and
+ 4. any conditions leading to undefined behavior, and
  5. optionally, further clarifying (but not normative) statements.
 
 There is standard phrasing for each part, and rules that allow some of these
@@ -114,7 +114,7 @@ static.  The standard has evolved and will continue to evolve (slowly) as our
 experience grows, and certainly as we begin to use features introduced in
 C++11.  The coding standard document will be updated accordingly.
 
-Question, Comments and Feedback
+Questions, Comments, and Feedback
 ===============================
 If you have questions, comments, suggestions for improvement or any other inquiries regarding BSL or this wiki, feel free to open an issue
 in the [issue tracker](issues).

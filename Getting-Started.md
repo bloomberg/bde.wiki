@@ -44,7 +44,7 @@ configurations) enable additional debugging code in the libraries themselves. Se
 
 See the [issue tracker](issues) and the [Known Issues](Known-Issues) page for documentation of any known issues building, testing or using BSL on its supported platforms.
 
-Question, Comments and Feedback
+Questions, Comments, and Feedback
 ===============================
 If you have questions, comments, suggestions for improvement or any other inquiries regarding BSL or this wiki, feel free to open an issue
 in the [issue tracker](issues).

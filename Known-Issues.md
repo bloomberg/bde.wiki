@@ -17,7 +17,7 @@ has been defined in tools/test_filter.py to skip these test cases when
 executed on a virtual machine, which can be activated by specifying the
  ```HOST=VM``` argument or environment variable to the build process.
 
-Question, Comments and Feedback
+Questions, Comments, and Feedback
 ===============================
 If you have questions, comments, suggestions for improvement or any other inquiries regarding BSL or this wiki, feel free to open an issue
 in the [issue tracker](issues).
