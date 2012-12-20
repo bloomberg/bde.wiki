@@ -133,29 +133,6 @@ be installed by obtaining it from the Debian 6 repository, as follows (this proc
 In the command box in the build instructions above where ```bsl_gyp.py``` is executed, the builder will need to execute the script using ```python2.6```
 instead of just ```python```.
 
-### SUSE Linux Enterprise Server 11 and 12 ###
-
-The C++ standard library on SLES 11 and 12 is installed into ```/usr/include/c++```, as it is on other GNU/Linux distributions.
-It is stored in a subdirectory named with the major and minor version numbers of the toolchain (for the GCC 4.5.0 toolchain,
-the directory is ```/usr/include/c++/4.5```). On most GNU/Linux distributions, there is also a symbolic link present that
-allows the standard library to be found using the major, minor and patch version numbers of the toolchain, and the BSL
-headers expect this to be present. On SLES 11 and 12, it is not present.
-
-To rectify this, on SLES 11, execute this command (this will require `root` privileges):
-
-```
-ln -sf 4.5 /usr/include/c++/4.5.0
-```
-
-On SLES 12, execute this command (this will require `root` privileges):
-
-```
-ln -sf 4.7 /usr/include/c++/4.7.1
-```
-
-There is an [open issue](issues/3) in the BSL issue tracker to improve the BSL headers
-to accommodate this distribution.
-
 Questions, Comments, and Feedback
 ===============================
 If you have questions, comments, suggestions for improvement or any other inquiries regarding BSL or this wiki, feel free to open an issue
