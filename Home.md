@@ -44,21 +44,21 @@ Some of the highlights of BSL include:
 * Support for runtime polymorphic memory allocators
     * Provides more efficient application-specific memory-allocation behavior.
     * Provides facilities for testing memory allocation.
-    * (see `bslma`)
+    * (see [`bslma`](http://bloomberg.github.com/bsl/group__bslma.html))
 
 * Enhanced type trait support and trait-aware container facilities
     * Provides for efficient move semantics (similar to to C++11 move-semantics)
-    * (see `bslmf`)
+    * (see [`bslmf`](http://bloomberg.github.com/bsl/group__bslmf.html))
 
 * Support for defensive programming through a configurable assert facility
     * Support for testing those defensive checks ("negative testing")
-    * (see `bsls_assert` and `bsls_asserttest`)
+    * (see [`bsls_assert`](http://bloomberg.github.com/bsl/group__bsls__assert.html) and [`bsls_asserttest`](http://bloomberg.github.com/bsl/group__bsls__asserttest.html))
 
 * A facility for testing generic container instantiations with a range of troublesome types
-    * (see `bsltf`)
+    * (see [`bsltf`](http://bloomberg.github.com/bsl/group__bsltf.html))
 
-* Implementations for basic atomic operations with flexible memory semantics
-    * (see `bsls_atomic`)
+* Implementations of basic atomic operations with flexible memory semantics
+    * (see [`bsls_atomic`](http://bloomberg.github.com/bsl/group__bsls__atomic.html))
 
 Getting Started
 ===============
