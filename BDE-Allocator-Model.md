@@ -21,7 +21,7 @@ likely to be tedious and to result in significant object code size
 increase.  Finally, the standard is unclear with regards to the copy
 semantics of stateful allocators.
 
-The BDE allocator model provides a solution to these issues.  BDE
+The BDE allocator model provides a solution to these http://github.com/bloomberg/bsl/issues.  BDE
 provides an allocator
 [*protocol*](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bsldoc/bsldoc_glossary.h#L177)
 and concrete allocator implementations that can be passed as
@@ -236,7 +236,7 @@ All [`bslma`](http://github.com/bloomberg/bsl/tree/master/groups/bsl/bslma/doc/b
 Questions, Comments, and Feedback
 ===============================
 If you have questions, comments, suggestions for improvement or any other inquiries regarding BSL or this wiki, feel free to open an issue
-in the [issue tracker](issues).
+in the [issue tracker](http://github.com/bloomberg/bsl/issues).
 
 ___
 <a rel="license" href="http://creativecommons.org/licenses/by-sa/3.0/deed.en_US"><img alt="Creative Commons License" style="border-width:0" src="http://i.creativecommons.org/l/by-sa/3.0/80x15.png" /></a>&nbsp;&nbsp;<span xmlns:dct="http://purl.org/dc/terms/" href="http://purl.org/dc/dcmitype/Text" property="dct:title" rel="dct:type">BSL Wiki</span> by <a xmlns:cc="http://creativecommons.org/ns#" href="http://bloomberg.com/company" property="cc:attributionName" rel="cc:attributionURL">Bloomberg Finance L.P.</a> is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/3.0/deed.en_US">Creative Commons Attribution-ShareAlike 3.0 Unported License</a>.
