@@ -110,7 +110,7 @@ additional libraries include:
 * Network channel pools and session pools.
 * Logging infrastructure.
 
-Our immediate focus is an extended a date (and time) facility along with
+Our immediate focus is an extended date (and time) facility along with
 additional memory-allocators, which we aim to provide in 2013.
 
 Questions, Comments, and Feedback
