@@ -42,15 +42,13 @@ containers that take advantage of the features of the rest of BSL.
 Some of the highlights of BSL include:
 
 * Support for runtime polymorphic memory allocators
-
     * Provides more efficient application-specific memory-allocation behavior.
     * Provides facilities for testing memory allocation.
     * (see `bslma`)
 
-* Enhanced type trait support and trait-aware container facilities (see bslmf)
-
+* Enhanced type trait support and trait-aware container facilities
     * Provides for efficient move semantics (similar to to C++11 move-semantics)
-    * (see `blsmf`)
+    * (see `bslmf`)
 
 * Support for defensive programming through a configurable assert facility
     * Support for testing those defensive checks ("negative testing")
@@ -60,7 +58,6 @@ Some of the highlights of BSL include:
     * (see `bsltf`)
 
 * Implementations for basic atomic operations with flexible memory semantics
-
     * (see `bsls_atomic`)
 
 Getting Started
