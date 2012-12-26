@@ -223,7 +223,7 @@ Note that "alignment", as used by BDE components, does not deal with page bounda
 
 Swap
 ----
-When implementing the `swap` method, classes whose objects store allocators should not exchange their respective allocators.  A invocation of the `swap` method is completed in constant time only if the allocators of the objects being swapped compare equal.
+When implementing the `swap` method, classes whose objects store allocators should not exchange their respective allocators.  An invocation of the `swap` method is completed in constant time only if the allocators of the objects being swapped compare equal.
 
 Returning objects that allocate memory by-value
 -----------------------------------------------
