@@ -15,7 +15,7 @@ after unpacking the file you should rename the directory to a shorter name to av
 ### Build System ###
 
 BSL uses a meta build system called [Generate Your Projects](http://code.google.com/p/gyp), also known as `gyp`. This tool is used
-to generate a native build system for the platform you choose to build on. It can generate GNU-style Makefiles, Visual Studio project files,
+to generate a native build system for the platform you choose to build on. It can generate GNU `make`-style Makefiles, Visual Studio project files,
 Xcode project files and more.
 
 ### Build Configurations and Options ###
