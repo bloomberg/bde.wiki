@@ -93,46 +93,6 @@ The build process will create a number of subdirectories under `build` containin
 
 RHEL 5 includes Python 2.4.x, which is too old to be able to run `gyp` to generate the BSL build system. Python 2.6 can be installed from the "Extra Packages for Enterprise Linux" (EPEL) repository to satisfy this requirement. In the command box above where ```bsl_gyp.py``` is executed, the builder will need to execute the script using ```python26``` instead of just ```python```.
 
-### Debian 5 ###
-
-Debian 5 includes Python 2.5, which does not support the syntax used in the run_unit_tests.py script (used to run BSL's unit tests). Python 2.6 can
-be installed by obtaining it from the Debian 6 repository, as follows (this process requires root privileges):
-
-* Add a line similar to the one below to /etc/apt/sources.list to enable the 'squeeze' repository. You may select any Debian mirror site
-  you wish in the URL.
-
-  ```
-  deb http://ftp.debian.org/debian squeeze main
-  ```
-
-* Update the ```apt``` package indexes to take into account the additional repository.
-
-  ```
-  apt-get update
-  ```
-
-* Create an /etc/apt/preferences file, which will be used to ensure that ```apt``` prefers packages from the Debian 5 repository and does not
-  upgrade your system to Debian 6.
-
-  ```
-  Package: *
-  Pin: release 5.0*
-  Pin-Priority: 700
-
-  Package: *
-  Pin: release 6.0*
-  Pin-Priority: 650
-  ```
-
-* Install the ```python2.6``` package, forcing it to be installed from the Debian 6 repository.
-
-  ```
-  apt-get install -t 6.0* python2.6
-  ```
-
-In the command box in the build instructions above where ```bsl_gyp.py``` is executed, the builder will need to execute the script using ```python2.6```
-instead of just ```python```.
-
 Questions, Comments, and Feedback
 ===============================
 If you have questions, comments, suggestions for improvement or any other inquiries regarding BSL or this wiki, feel free to open an issue
