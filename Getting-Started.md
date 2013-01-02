@@ -26,6 +26,10 @@ in the resulting binaries. Release configuration builds are optimized and do not
 In addition, BSL has a build option called "Safe mode". Safe mode builds (which can be combined with either Debug or Release
 configurations) enable additional debugging code in the libraries themselves. See [this] page for more details on Safe mode.
 
+### Build Requirements ###
+
+The BSL library itself builds fairly quickly and does not require a significant amount of resources (CPU time or memory), but the BSL unit test drivers are substantially larger. Due to the number of template instantiations created in some of the test drivers for BSL containers, it is not unusual for the C++ compiler to have a working set of more than 1GB of RAM during a build of these test drivers when the compiler's optimizer is enabled. If a parallel build is invoked, it is quite possible for the build process to consume 4GB (or more) of RAM at its peak.
+
 ## Building BSL ##
 
 * To build BSL on a supported GNU/Linux distribution, follow [these](Building-BSL-On-GNU-Linux) instructions.
