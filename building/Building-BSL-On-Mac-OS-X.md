@@ -89,7 +89,7 @@ With the build system produced, BSL can be built using the following commands:
 
 ```
 cd build
-make [(all|all_libs|all_tests_build|all_tests_run)] [BUILDTYPE=(Release|Debug)] [V=(1|2)] [CXX=clang++] [HOST=VM] [TIMEOUT=n]
+make [(all|all_libs|all_tests_build|all_tests_run)] [BUILDTYPE=(Release|Debug)] [V=(1|2)] [CXX=g++] [HOST=VM] [TIMEOUT=n]
 ```
 
 The makefile targets available are:
@@ -107,7 +107,7 @@ to see them you can specify the ```V``` variable to do so. In addition, the ```V
 of any unit tests executed during the build process with '1' translated to 'verbose' and '2' translated to
 'very verbose'.
 
-By default, a Makefile driven build will use GCC to compile and link; if you wish to use Clang instead, specify ```CXX=clang++```.
+By default, a Makefile driven build will use Clang to compile and link; if you wish to use GCC instead, specify ```CXX=g++```, and see the relevant notes at the bottom of this page.
 
 For an `all` or `all_tests_run` build, the BSL tests will be executed. If any test fails, the build process
 will stop at that point. If the build runs to completion and `make` returns without an error, that indicates
