@@ -12,6 +12,7 @@ Studio solution and project files. In the top-level directory of the BSL distrib
 
 ```
 python tools\bsl_gyp.py -G msvs_version=(2010|2012) [-D library=(static_library|shared_library)] [-D dbg_safe=(0|1)]
+                        [-D cflags_cc_extra=<flags>] [-D ldflags_extra=<flags>]
 ```
 
 The -G parameter to the `bsl_gyp.py` script tells it to generate Visual Studio project/solution files for a specific Visual Studio release.
@@ -28,6 +29,15 @@ The optional parameters to the `bsl_gyp.py` script are:
 * `dbg_safe`
 
     This controls whether Safe mode is enabled in the libraries. The default is non-Safe mode.
+
+* `cflags_cc_extra`
+
+    This variable contains any additional compiler flags that should be provided to the C++ compiler while building BSL.
+
+* `ldflags_extra`
+
+    This variable contains any additional linker flags that should be provided to the linker when linking BSL's unit tests
+    (and shared libraries, if they are being built).
 
 Successful execution of this script will not produce any console output, but will create a Visual Studio solution file named
 `bsl.sln` and some Visual Studio project files in the top-level directory of the BSL distribution.
