@@ -42,7 +42,7 @@ Unix
 
 BSL has been built and tested on a number of Unix and Unix-derived platforms.
 
-* **[Apple Mac OS X](Building-BSL-On-Mac-OS-X)** 10.6 64-bit x86_64 with Xcode 4.4, 10.8 64-bit x64_64 with Xcode 4.5
+* **[Apple Mac OS X](Building-BSL-On-Mac-OS-X)** 10.6 64-bit x86_64 with Xcode 4.4 (deprecated), 10.8 64-bit x64_64 with Xcode 4.5 (current, and using Clang-based compiler only)
 
 * **[FreeBSD](Building-BSL-On-FreeBSD)** 8.3 and 9.0
 
