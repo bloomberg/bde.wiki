@@ -3,8 +3,7 @@
 ### Prerequisites ###
 
 * A working C++ toolchain, including compiler, preprocessor, linker, and C++ standard library. As noted on the
-[Supported Platforms](Supported-Platforms) page, BSL has only been tested with one version of Apple's Xcode development
-toolkit.
+[Supported Platforms](Supported-Platforms) page, BSL has only been tested with one version of Apple's Xcode development toolkit. Note that while Xcode provides two C++ compilers (GCC and Clang), BSL is only supported using the Clang-based compiler.
 * Python 2.6.x - 2.7.x (required for `gyp`)
 
 ## Building BSL ##
