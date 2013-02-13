@@ -16,9 +16,9 @@ All distributions support **32-bit x86** and **64-bit x86_64**:
   * Note: openSUSE 11.4 should also support BSL since it is nearly identical to SLES 11.4.
 * **SUSE Linux Enterprise Server 12.2**
   * Note: openSUSE 12.2 should also support BSL since it is nearly identical to SLES 12.2.
-* **Red Hat Enterprise Linux 5.8**
-  * Note: CentOS 5.8 and Oracle Linux 5.8 should also support BSL since they are nearly identical to RHEL 5.8.
-  * Note: RHEL 5.8 includes Python 2.4.x, which is not compatible with the build system that BSL uses. Python 
+* **Red Hat Enterprise Linux 5.9**
+  * Note: CentOS 5.9 and Oracle Linux 5.9 should also support BSL since they are nearly identical to RHEL 5.9.
+  * Note: RHEL 5.9 includes Python 2.4.x, which is not compatible with the build system that BSL uses. Python 
     2.6 can be installed from the EPEL repository to solve this problem.
 * **Red Hat Enterprise Linux 6.3**
   * Note: CentOS 6.3 and Oracle Linux 6.3 should also support BSL since they are nearly identical to RHEL 6.3.
