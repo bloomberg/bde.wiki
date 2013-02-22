@@ -10,8 +10,9 @@ distribution's standard toolchain (compiler, linker, C++ standard library, etc.)
 
 All distributions support **32-bit x86** and **64-bit x86_64**:
 
-* **Debian 6.0.5**
+* **Debian 6.0.6**
 * **Fedora 17**
+* **Fedora 18**
 * **SUSE Linux Enterprise Server 11.4**
   * Note: openSUSE 11.4 should also support BSL since it is nearly identical to SLES 11.4.
 * **SUSE Linux Enterprise Server 12.2**
