@@ -8,7 +8,7 @@ BSL has been [built](Building-BSL-On-GNU-Linux) and tested on the Linux distribu
 particular distribution or version; in those cases, they are noted along with that entry. Except where noted, BSL was built using the
 distribution's standard toolchain (compiler, linker, C++ standard library, etc.).
 
-All distributions support **32-bit x86** and **64-bit x86_64**:
+All distributions supported using **32-bit x86** or **64-bit x86_64** processors:
 
 * **Debian 6.0.6**
 * **Fedora 17**
@@ -49,9 +49,9 @@ BSL has been built and tested on a number of Unix and Unix-derived platforms.
 
 * **[Solaris 10 (SunOS 5.10)](Building-BSL-On-Oracle-Solaris)** on 64-bit SPARC with either Sun Studio 12 or GCC 4.3.x
 
-* **[IBM AIX 6.1](/Building-BSL-On-IBM-AIX)** 64-bit POWER with IBM XL C++ 10.1
+* **[IBM AIX 6.1](Building-BSL-On-IBM-AIX)** 64-bit POWER with IBM XL C++ 10.1
 
-    Note: Building `bslstl_list` on IBM AIX currently requires `pmr21426`.
+    Note: Building `bslstl_list.t` on IBM AIX currently requires `pmr21426`.
 
 Questions, Comments, and Feedback
 ===============================
