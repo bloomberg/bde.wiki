@@ -10,7 +10,7 @@ distribution's standard toolchain (compiler, linker, C++ standard library, etc.)
 
 All distributions supported using **32-bit x86** or **64-bit x86_64** processors:
 
-* **Debian 6.0.6**
+* **Debian 6.0.7**
 * **Fedora 17**
 * **Fedora 18**
 * **SUSE Linux Enterprise Server 11.4**
