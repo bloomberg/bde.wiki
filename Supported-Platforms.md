@@ -10,7 +10,7 @@ distribution's standard toolchain (compiler, linker, C++ standard library, etc.)
 
 All distributions supported using **32-bit x86** or **64-bit x86_64** processors:
 
-* **Debian 6.0.7**
+* **Debian 6.0**
 * **Debian 7.0**
 * **Fedora 17**
 * **Fedora 18**
@@ -23,7 +23,7 @@ All distributions supported using **32-bit x86** or **64-bit x86_64** processors
     2.6 can be installed from the EPEL repository to solve this problem.
 * **Red Hat Enterprise Linux 6.4**
   * Note: CentOS 6.4 and Oracle Linux 6.4 should also support BSL since they are nearly identical to RHEL 6.4.
-* **Ubuntu 12.04.2**
+* **Ubuntu 12.04**
 
 Microsoft Windows
 -----------------
