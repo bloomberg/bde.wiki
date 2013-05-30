@@ -21,8 +21,7 @@ likely to be tedious and to result in significant object code size
 increase.  Finally, the standard is unclear with regards to the copy
 semantics of stateful allocators.
 
-The BDE allocator model provides a solution to these http://github.com/bloomberg/bsl/issues.  BDE
-provides an allocator
+The BDE allocator model provides a solution to these issues.  BDE provides an allocator
 [*protocol*](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bsldoc/bsldoc_glossary.h#L177)
 and concrete allocator implementations that can be passed as
 constructor arguments (not as template parameters) to all objects that
