@@ -1,5 +1,5 @@
-BSL (pre-release)
-==========
+BDE Standard Library
+====================
 * [Online Library Documentation](http://bloomberg.github.com/bsl)
 * [Quick-Start Guide](wiki/Getting-Started)
 
@@ -10,7 +10,7 @@ well as development tools and methodology.   Originally developed at
 Bloomberg L.P., BDE is intended to form the foundation for large scale C++
 software products. 
 
-The BSL (Basic Standard Library), the first BDE library available with an 
+The BSL (BDE Standard Library), the first BDE library available with an 
 open-source license, provides implementations for portions of the C++ 
 standard library, particularly the container types, as well as a suite of
 system utilities, meta-functions, and algorithms needed to build such 
@@ -33,7 +33,7 @@ These libraries, along with the tools and methodology that accompany them,
 are meant to enable developers to create their own C++ software that meets 
 similar standards of quality.
 
-The Basic Standard Library
+The BDE Standard Library
 --------------------------
 BSL provides a finely factored collection
 of tools that form the foundation for cross-platform component-based
