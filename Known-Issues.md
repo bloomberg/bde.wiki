@@ -5,6 +5,12 @@ tracker](http://github.com/bloomberg/bsl/issues),
 below are some additional http://github.com/bloomberg/bsl/issues that may experienced on some
 platforms while building, testing or using BSL.
 
+* 'bsl' fails to compile using Xcode 5
+
+The 'bsl' package group will fail to compile when using Xcode 5. This issue is
+currently being investigated. See the relevant open issues in the Issues page
+for more details (in particular #92 and #102). For now, please use Xcode 4 instead.
+
 * Virtualization causes bsls_atomic.t cases 7/8 to appear to hang
 
 When these test cases are run in a virtual machine, they
@@ -15,7 +21,7 @@ has been seen in both VirtualBox and VMware Player, on both
 GNU/Linux and Microsoft Windows host platforms. For this reason, a filter
 has been defined in tools/test_filter.py to skip these test cases when
 executed on a virtual machine, which can be activated by specifying the
- ```HOST=VM``` argument or environment variable to the build process.
+ ```HOST=VM``` environment variable to the build process.
 
 Questions, Comments, and Feedback
 ===============================
