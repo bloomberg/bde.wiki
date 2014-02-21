@@ -1,4 +1,4 @@
-# Building BDE On Solaris (SunOS) #
+# Building BDE On Mac OS X #
 
 ### Prerequisites ###
 
