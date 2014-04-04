@@ -69,7 +69,11 @@ file system utilities.  The current highlights of BDL include:
 * Additional concrete implementations of the allocator interface defined in BSL
     * `BufferedSequentialAllocator` provides a concrete allocator that allocates (or returns) memory from a client supplied buffer
     * `GuardedAllocator` provides an allocator that assists in discovering memory corruption
-    * (see [`bdlma`](http://bloomberg.github.com/bsl/group__bdlma.html))
+    * (see [`bdlma`](http://bloomberg.github.com/bde/group__bdlma.html))
+* Value types and utilities that support decimal floating point arithmetic (IEEE754-2008) (see `bdldfp_decimal.h`)
+    * These types are is useful where exact representations of decimal fractions are required (e.g., financial transactions). 
+    * The provided interfaces  are based on the TR from the C++ Standards Committee: [Decimal Types for C++](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2009/n2849.pdf) 
+    * The implementation utilizes the [decNumber](http://speleotrove.com/decimal/decnumber.html) library, and and compiler native types (including hardware support) where available.
 
 
 Getting Started
