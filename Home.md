@@ -25,11 +25,11 @@ Goals and Benefits of BDE
 BDE aims to provide libraries that meet superior standards in terms of their
 design, documentation, and testing (see [Mission Statement](wiki/Mission-Statement)).
 Every component (i.e., `.h`/`.cpp` file pair) provides thorough component-, class-, and
-method-level documentation (see [Online Library Documentation](http://bloomberg.github.com/bsl))
+method-level documentation (see [Online Library Documentation](http://bloomberg.github.com/bde)
 , including a compilable example for using that type.  Every component also
 has a thorough test-driver that tests every public method of that component
 through a comprehensive range of input
-(see [`bslstl_map.t.cpp`](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bslstl/bslstl_map.t.cpp)).
+(see [`bslstl_map.t.cpp`](http://github.com/bloomberg/bde/blob/master/groups/bsl/bslstl/bslstl_map.t.cpp)).
 
 These libraries, along with the tools and methodology that accompany them, are meant to enable developers to create their own C++ software that meets similar standards of quality.
 
@@ -43,21 +43,21 @@ features of the rest of BSL.  Some of the highlights of BSL include:
 * Support for runtime polymorphic memory allocators
     * Provides more efficient application-specific memory-allocation behavior.
     * Provides facilities for testing memory allocation.
-    * (see [`bslma`](http://bloomberg.github.com/bsl/group__bslma.html))
+    * (see [`bslma`](http://bloomberg.github.com/bde/group__bslma.html))
 
 * Enhanced type trait support and trait-aware container facilities
     * Provides for efficient move semantics (similar to to C++11 move-semantics)
-    * (see [`bslmf`](http://bloomberg.github.com/bsl/group__bslmf.html))
+    * (see [`bslmf`](http://bloomberg.github.com/bde/group__bslmf.html))
 
 * Support for defensive programming through a configurable assert facility
     * Support for testing those defensive checks ("negative testing")
-    * (see [`bsls_assert`](http://bloomberg.github.com/bsl/group__bsls__assert.html) and [`bsls_asserttest`](http://bloomberg.github.com/bsl/group__bsls__asserttest.html))
+    * (see [`bsls_assert`](http://bloomberg.github.com/bde/group__bsls__assert.html) and [`bsls_asserttest`](http://bloomberg.github.com/bde/group__bsls__asserttest.html))
 
 * A facility for testing generic container instantiations with a range of troublesome types
-    * (see [`bsltf`](http://bloomberg.github.com/bsl/group__bsltf.html))
+    * (see [`bsltf`](http://bloomberg.github.com/bde/group__bsltf.html))
 
 * Implementations of basic atomic operations with flexible memory semantics
-    * (see [`bsls_atomic`](http://bloomberg.github.com/bsl/group__bsls__atomic.html))
+    * (see [`bsls_atomic`](http://bloomberg.github.com/bde/group__bsls__atomic.html))
 
 The BDE Development Library (BDL)
 ---------------------------------
@@ -70,7 +70,7 @@ file system utilities.  The current highlights of BDL include:
     * `BufferedSequentialAllocator` provides a concrete allocator that allocates (or returns) memory from a client supplied buffer
     * `GuardedAllocator` provides an allocator that assists in discovering memory corruption
     * (see [`bdlma`](http://bloomberg.github.com/bde/group__bdlma.html))
-* Value types and utilities that support decimal floating point arithmetic (IEEE754-2008) (see `bdldfp_decimal.h`)
+* Value types and utilities that support decimal floating point arithmetic (IEEE754-2008) (see [`bdldfp`](http://bloomberg.github.com/bde/group__bdldfp.html) and [`bdldfp_decimal`](http://bloomberg.github.com/bde/group__bdldfp__decimal.html))
     * These types are is useful where exact representations of decimal fractions are required (e.g., financial transactions). 
     * The provided interfaces  are based on the TR from the C++ Standards Committee: [Decimal Types for C++](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2009/n2849.pdf) 
     * The implementation utilizes the [decNumber](http://speleotrove.com/decimal/decnumber.html) library, and and compiler native types (including hardware support) where available.
@@ -94,7 +94,7 @@ Some other introductory material includes:
 One of the key elements of the BDE libraries is the extensive header
 (i.e., component-level) documentation. Doxygen for BDE can be
 found here:
-[Online Library Documentation](http://bloomberg.github.com/bsl),
+[Online Library Documentation](http://bloomberg.github.com/bde),
 although the documentation in the headers themselves is intended for
 reading on its own (without `doxygen`).
 
