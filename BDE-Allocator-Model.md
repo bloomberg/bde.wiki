@@ -1,25 +1,22 @@
 This document provides information about the BDE allocator model, the rationale for its use, the available concrete allocators, and relevant code examples.
 
-## Why Use Allocators?
+## History of Allocators
 
-STL Allocators were introduced to provide containers an abstraction for the different pointer types on the Intel architecture (such as near and far pointers).  That use was rendered obsolete after the C++ standard (section 20.1.5 of the 1998 standard) specified the requirements on an allocator type.  The standard specified that all standard containers be parameterized on an allocator type.
+STL Allocators were introduced to provide containers an abstraction for the different pointer types on the Intel architecture (such as near and far pointers).  That use was rendered obsolete after the C++ standard (section 20.1.5 of the 1998 standard) specified the requirements on an allocator type.  The standard specification that all standard containers be parameterized on an allocator type made them independent of the underlying memory model.
 
-Such an allocator object would provide users greater control over the memory usage of individual objects,  the memory source (for example: stack, heap, shared memory, etc.) and how it is distributed. By using allocators, an application can ensure efficient memory usage by reducing the number of distinct calls to global operators `new` and `delete` (and functions `std::malloc` and `std::free`).
+Allocator objects provide users greater control over the memory usage of individual objects.  By changing the allocation strategy users can control the memory source (for example: stack, heap, shared memory, etc.) e.g., memory for short-lived temporary objects can be supplied from fast, fixed size memory allocations on the stack.  Additionally, allocator objects can be used to avoid fragmentation in long-running processes and to improve locality of reference among objects by colocating them.
 
-## Rationale for the BDE Allocator Model
+Although standard allocators provide users great control on how containers can allocate memory, the C++03 allocator specification introduced two distinct problems:
 
-Although C++ standard allocators provide users great control on how containers can allocate memory, having a templated allocator argument introduces other problems.  Two containers instantiated with different
-allocator types refer to different types making interoperability between them difficult and limiting the allocator type to a per-class (as opposed to a per-instance) basis.  The standard's requirement of a
-templated allocator type is limited to containers and does not address other user-defined types that allocate memory.  Although users can augment their types to take a templated allocator type, such use is
-likely to be tedious and to result in significant object code size increase.  Finally, the standard is unclear with regards to the copy semantics of stateful allocators.
+1. The allocator used to supply memory to a container and its underlying objects is not the same.  This issue was resolved with the introduction of the scoped_allocator_adaptor template in the C++11 standard (section 20.12).
 
-The BDE allocator model provides a solution to these issues.  BDE provides an allocator [*protocol*](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bsldoc/bsldoc_glossary.h#L177) and concrete allocator implementations that can be passed as constructor arguments (not as template parameters) to all objects that allocate memory.  The type of an object is unaffected by the passed-in allocator and the user has full control over the scope of an allocator instance.  As the model specifies a [*protocol*](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bsldoc/bsldoc_glossary.h#L177), it is easier to create concrete implementations and use them.  The allocator model requires all elements (data members) of a container (object) to use the same allocator as the container (object).  Also, the allocator is not transferred on copy construction.
-
-For further information on the rationale refer to this [paper](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2005/n1850.pdf).
+2. Two containers instantiated with different allocator types refer to distinct types making interoperability between them difficult.  A proposal for the use of Polymorphic allocators that would solve this issue is provided [here](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3525.pdf).
 
 ## `bslma::Allocator` protocol
 
-[`bslma::Allocator`](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bslma/bslma_allocator.h#L398) is a [protocol](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bsldoc/bsldoc_glossary.h#L177) that serves as a vocabulary type for various memory allocation mechanisms.  The interface of this class includes two virtual methods [`allocate`](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bslma/bslma_allocator.h#L427) and [`deallocate`](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bslma/bslma_allocator.h#L438) whose signatures are:
+BDE provides allocators and container implementations that solve the issues mentioned above.  BDE provides an allocator [*protocol*](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bsldoc/bsldoc_glossary.h#L177) and concrete allocator implementations that can be passed as constructor arguments (not as template parameters) to all objects that allocate memory.  The type of an object is unaffected by the passed-in allocator and the user has full control over the scope of an allocator instance.  As the model specifies a [*protocol*](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bsldoc/bsldoc_glossary.h#L177), it is easier to create concrete implementations and use them.  The allocator model requires all elements (data members) of a container (object) to use the same allocator as the container (object).  Also, the allocator is not transferred on copy construction.
+
+[`bslma::Allocator`](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bslma/bslma_allocator.h#L398) is a [protocol](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bsldoc/bsldoc_glossary.h#L177) for memory allocation mechanisms.  The interface of this class includes two virtual methods [`allocate`](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bslma/bslma_allocator.h#L427) and [`deallocate`](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bslma/bslma_allocator.h#L438) whose signatures are:
 
 ```c++
     virtual void *allocate(size_type size) = 0;
@@ -55,7 +52,7 @@ The [`bslma_allocator`](http://github.com/bloomberg/bsl/blob/master/groups/bsl/b
 
 A larger example of how to use this syntax is [here](http://github.com/bloomberg/bsl/blob/master/samples/object_pool/objectpool.h#L106).
 
-Each BDE class that allocates memory requires an allocator at construction.  This allocator argument provides clients fine-grained control over the memory usage of individual objects by substituting the default allocator with an object-specific alternative.  Because the protocol is public, clients can write their own, customized allocator classes, and use those customized allocators with the BDE classes.
+Each BDE class that allocates memory requires an allocator at construction.  This allocator argument provides clients fine-grained control over the memory usage of individual objects by substituting the default allocator with an object-specific alternative.  Clients can write their own, customized allocator classes, and use those customized allocators with the BDE classes.
 
 ## Allocator Instances
 
@@ -63,9 +60,9 @@ The BDE allocator model provides two static (global) allocator instances of whic
 
 * Default allocator: This is the allocator that is used by default by all BDE objects. Users can access the default allocator by calling the [`defaultAllocator`](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bslma/bslma_default.h#L714) method in [`bslma::Default`](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bslma/bslma_default.h#L663).
 
-* Global allocator: This is the allocator that is used by default for constructing global singleton objects. Users can access the global allocator by calling the [`globalAllocator`](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bslma/bslma_default.h#L731) method in [`bslma::Default`](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bslma/bslma_default.h#L663).
+* Global allocator: This is the allocator that is used by default for constructing objects with static linkage. Users can access the global allocator by calling the [`globalAllocator`](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bslma/bslma_default.h#L731) method in [`bslma::Default`](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bslma/bslma_default.h#L663).
 
-The ability to set the default or the global allocator is intended primarily for testing correct allocator propagation in composite types.  Although code other than test drivers can set the default allocator by calling the [`setDefaultAllocator`](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bslma/bslma_default.h#L697) method in [`bslma::Default`](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bslma/bslma_default.h#L663), doing so is **strongly** discouraged as changing the default allocator can lead to unintended effects in multi-threaded applications. If an application must set the default alloactor it must do so in the very beginning of `main` and library code should **never** set these allocators. Once set, these allocators should remain in effect throughout the lifetime of an application. By default, the default and global allocators are the [`bslma::NewDeleteAllocator`](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bslma/bslma_newdeleteallocator.h#L256).
+The ability to set the default or the global allocator is intended primarily for testing correct allocator propagation in composite types.  Although code other than test drivers can set the default allocator by calling the [`setDefaultAllocator`](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bslma/bslma_default.h#L697) method in [`bslma::Default`](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bslma/bslma_default.h#L663), doing so is **strongly** discouraged as changing the default allocator can lead to unintended effects in multi-threaded applications. If an application must set the default alloactor it must do so in the very beginning of `main` and library code should **never** set these allocators. Once set, these allocators should remain in effect throughout the lifetime of an application. The [`bslma::NewDeleteAllocator`](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bslma/bslma_newdeleteallocator.h#L256) is the used for the default and global allocators unless they are explicitly modified.
 
 Refer to the [`bslma_default`](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bslma/bslma_default.h) component for further information on the default and global allocators.
 
@@ -97,7 +94,7 @@ The [`bdlma`](http://github.com/bloomberg/bdl/tree/master/groups/bdl/bdlma) pack
 
 * [`BufferedSequentialAllocator`](http://github.com/bloomberg/bdl/blob/master/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.h#L210): This class provides a fast allocator that dispenses heterogeneous blocks of memory (of varying, user-specified sizes) from an external buffer whose address and size (in bytes) are supplied at construction. Refer to the [`bdlma_bufferedsequentialallocator`](http://github.com/bloomberg/bdl/blob/master/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.h) component for more information.
 
-* [`MultipoolAllocator`](http://github.com/bloomberg/bdl/blob/master/groups/bdl/bdlma/bdlma_multipoolallocator.h#L625): This class provides that maintains a configurable number of ['bdlma::Pool'](http://github.com/bloomberg/bdl/blob/master/groups/bdl/bdlma/bdlma_pool.h#L301) objects, each dispensing maximally-aligned memory blocks of a unique size. Refer to the [`bdlma_multipoolallocator`](http://github.com/bloomberg/bdl/blob/master/groups/bdl/bdlma/bdlma_multipoolallocator.h) component for more information.
+* [`MultipoolAllocator`](http://github.com/bloomberg/bdl/blob/master/groups/bdl/bdlma/bdlma_multipoolallocator.h#L625): This class maintains a configurable number of ['bdlma::Pool'](http://github.com/bloomberg/bdl/blob/master/groups/bdl/bdlma/bdlma_pool.h#L301) objects, each dispensing maximally-aligned memory blocks of a unique size. Refer to the [`bdlma_multipoolallocator`](http://github.com/bloomberg/bdl/blob/master/groups/bdl/bdlma/bdlma_multipoolallocator.h) component for more information.
 
 * [`SequentialAllocator`](http://github.com/bloomberg/bdl/blob/master/groups/bdl/bdlma/bdlma_sequentialallocator.h#L236): This class provides a fast allocator that dispenses heterogeneous blocks of memory (of varying, user-specified sizes) from a sequence of dynamically-allocated buffers. Refer to the [`bdlma_sequentialallocator`](http://github.com/bloomberg/bdl/blob/master/groups/bdl/bdlma/bdlma_sequentialallocator.h) component for more information.
 
@@ -177,21 +174,23 @@ When writing templatized code that may be parameterized on types that allocate m
     using namespace BloombergLP;
     
     template <typename TYPE>
-    TYPE *createObject(bslma::Allocator *basicAllocator, bsl::false_type)
+    void appendDefaultElement(bsl::vector<TYPE> *array, bslma::Allocator *basicAllocator, bsl::false_type)
     {
-        return new (*basicAllocator) TYPE();
+        TYPE newElement;
+        array->push_back(newElement);
     }
 
     template <typename TYPE>
-    TYPE *createObject(bslma::Allocator *basicAllocator, bsl::true_type)
+    void appendDefaultElement(bsl::vector<TYPE> *array, bslma::Allocator *basicAllocator, bsl::true_type)
     {
-        return new (*basicAllocator) TYPE(basicAllocator);
+        TYPE newElement(basicAllocator);
+        array->push_back(newElement);
     }
 
     template <typename TYPE>
-    TYPE *construct(bslma::Allocator *basicAllocator)
+    void appendDefaultElement(bsl::vector<TYPE> *array, bslma::Allocator *basicAllocator)
     {
-        return createObject(basicAllocator, bslma::UsesBslmaAllocator<TYPE>());
+        appendDefaultElement(array, basicAllocator, bslma::UsesBslmaAllocator<TYPE>());
     }
 ```
 
