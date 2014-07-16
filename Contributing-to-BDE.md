@@ -1,32 +1,24 @@
 # Contributing to BDE #
 
 If you'd like to help us improve and extend BDE and become a part of the BDE community,
-then we welcome your contributions! Below you will find some basic steps required to be able to contribute to BDE. If you have
+then we welcome your contributions! Below you will find some simple steps required to be able to contribute to BDE. If you have
 any questions about this process or any other aspect of contributing to a Bloomberg open source project, feel free to send an email to
 [open-tech@bloomberg.net](mailto:open-tech@bloomberg.net) and we'll get your questions answered as quickly as we can.
 
-### Contributor License Agreements ###
+### Contribution Licensing ###
 
-In order for us to be able to easily distribute BDE and defend any intellectual property claims against it, we need you to license your
-contributions to us through a Contributor License Agreement. This is a similar process to the one used by the Apache Software Foundation
-and many other major open source projects, and in fact our CLAs are modeled on the Apache CLAs.
+Since BDE is distributed under the terms of the [Apache License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.html), contributions that you make
+to BDE are licensed under the same terms. In order for us to be able to accept your contributions, we will need explicit confirmation from you that you
+are able and willing to provide them under these terms, and the mechanism we use to do this is called a Developer's Certificate of Origin [DCO](Developer-Certificate-of-Origin-1.1).
+This is very similar to the process used by the Linux(R) kernel, Samba, and many other major open source projects.
 
-If you are an individual contributor (the code you are contributing belongs to you, not to your employer or any other entity), then you need
-to complete and sign an [Individual Contributor License Agreement](Individual-Contributor-License-Agreement-Version-1.0). After you have
-signed this document, scan it (to a TIFF, PNG or black-and-white PDF, not a JPEG) and email the scanned image to [open-tech@bloomberg.net](mailto:open-tech@bloomberg.net). We'll confirm the receipt of your ICLA and once we've accepted it, you'll get an email from us with confirmation that your ICLA has
-been approved.
+To participate under these terms, all that you must do is include a line like the following as the last line of the commit message for each commit in your contribution:
 
-If you are a corporate contributor (an employee of a company or other organization that retains intellectual property rights in the code
-you have written, or will write, for BDE), your employer will need to complete and sign a
-[Corporate Contributor License Agreement](Corporate-Contributor-License-Agreement-Version-1.0). Please send a link to this document to
-the relevant person in your organization, and have them sign the document. Once it has been signed, they'll need to scan it (to a TIFF, PNG or black-and-white PDF,
-not a JPEG) and email the scanned image to [open-tech@bloomberg.net](mailto:open-tech@bloomberg.net). We'll confirm the receipt of their CCLA
-and once we've accepted it, they'll get an email from us with confirmation that their CCLA has been approved. After that is done, they can email
-us at the same address to let us know that you (and anyone else in your organization that wishes to contribute) are authorized to contribute
-under this CCLA.
+```
+Signed-Off-By: Random J. Developer <random@developer.example.org>
+```
 
-Note: We are aware that scanning and emailing documents is not the most efficient way to handle them, and we're working on an improved, web-browser
-based system for electronically executing CLAs. Stay tuned on that front.
+You must use your real name (sorry, no pseudonyms, and no anonymous contributions).
 
 ### Producing changes (patches) for BDE ###
 
@@ -42,7 +34,8 @@ on your contributions in your fork. To prepare a specific contribution for consi
 to follow:
 
 * Ensure that your contribution is in its own branch in your fork of the BDE repository (no other changes should be in the branch).
-* Each commit in your branch that you are submitting must have *your* email address as the 'author'. If you've signed a Contributor License Agreement, this must be the same email address as the one on the agreement. If you are contributing on behalf of your employer (for example, if you are a Bloomberg employee) your commits must have your corporate email address in the 'author' field. If you need to configure this specifically for your clone of the BDE repository (because you also work on other projects using ```git```), use ```git config user.email <address>``` in that repository clone to set the address for that single clone.
+* Each commit in your branch that you are submitting must have *your* email address as the 'author'. If you are contributing on behalf of your employer (for example, if you are a Bloomberg employee) your commits must have your corporate email address in the 'author' field. If you need to configure this specifically for your clone of the BDE repository (because you also work on other projects using ```git```), use ```git config user.email <address>``` in that repository clone to set the address for that single clone.
+* Each commit in your branch must include a Signed-Off-By line indicating your acceptance of the contribution terms outlined above. This can be added by Git itself, by including the '-s' command line argument when you run 'git commit'.
 * Use ```git rebase``` to ensure that your contribution applies cleanly to the *current* HEAD of the ```master``` branch in the BDE repository. This also provides a good opportunity to 'squash' any commits in your branch that you'd rather not have live on in infamy!
 * Create a GitHub 'pull request' for your branch, and select the ```submissions``` branch in the BDE repository as the target branch. We use
 this branch as the target for pull requests to avoid mistaken merges into the ```master``` branch. If you submit a pull request targeted at
@@ -52,7 +45,7 @@ After your pull request has been created, one of the BDE team developers will re
 in the GitHub issue associated with it. When they are satisfied that the code in the pull request is ready for further review and testing, it
 will be pulled into the internal development systems at Bloomberg, where it will be thoroughly tested against a number of production platforms to
 ensure it does not cause any regressions or unexpected behavior. When this process is complete, the contribution will be merged to ```master```
-and your pull request will be closed. (Note that it will be closed, not merged, because it is intentionally targeted at the ```submissions``` branch).
+and your pull request will be closed. (Note that it will be closed, not merged, because it was intentionally targeted at the ```submissions``` branch).
 
 ### Final comments ###
 
