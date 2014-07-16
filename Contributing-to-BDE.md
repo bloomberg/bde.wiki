@@ -5,28 +5,19 @@ then we welcome your contributions! Below you will find some basic steps require
 any questions about this process or any other aspect of contributing to a Bloomberg open source project, feel free to send an email to
 [open-tech@bloomberg.net](mailto:open-tech@bloomberg.net) and we'll get your questions answered as quickly as we can.
 
-### Contributor License Agreements ###
+### Contribution Licensing ###
 
-In order for us to be able to easily distribute BDE and defend any intellectual property claims against it, we need you to license your
-contributions to us through a Contributor License Agreement. This is a similar process to the one used by the Apache Software Foundation
-and many other major open source projects, and in fact our CLAs are modeled on the Apache CLAs.
+Since BDE is distributed under the terms of the [Apache License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.html), contributions that you make
+to BDE are licensed under the same terms. In order for us to be able to accept your contributions, we will need explicit confirmation from you that you
+are able and willing to provide them under these terms, and the mechanism we use to do this is called a Developer's Certificate of Origin [DCO](Developer-Certificate-of-Origin-1.1). This is very similar to the process used by the Linux(R) kernel, Samba, and many other major open source projects.
 
-If you are an individual contributor (the code you are contributing belongs to you, not to your employer or any other entity), then you need
-to complete and sign an [Individual Contributor License Agreement](Individual-Contributor-License-Agreement-Version-1.0). After you have
-signed this document, scan it (to a TIFF, PNG or black-and-white PDF, not a JPEG) and email the scanned image to [open-tech@bloomberg.net](mailto:open-tech@bloomberg.net). We'll confirm the receipt of your ICLA and once we've accepted it, you'll get an email from us with confirmation that your ICLA has
-been approved.
+To participate under these terms, all that you must do is include a line like the following as the last line of the commit message for each commit in your contribution:
 
-If you are a corporate contributor (an employee of a company or other organization that retains intellectual property rights in the code
-you have written, or will write, for BDE), your employer will need to complete and sign a
-[Corporate Contributor License Agreement](Corporate-Contributor-License-Agreement-Version-1.0). Please send a link to this document to
-the relevant person in your organization, and have them sign the document. Once it has been signed, they'll need to scan it (to a TIFF, PNG or black-and-white PDF,
-not a JPEG) and email the scanned image to [open-tech@bloomberg.net](mailto:open-tech@bloomberg.net). We'll confirm the receipt of their CCLA
-and once we've accepted it, they'll get an email from us with confirmation that their CCLA has been approved. After that is done, they can email
-us at the same address to let us know that you (and anyone else in your organization that wishes to contribute) are authorized to contribute
-under this CCLA.
+```
+Signed-Off-By: Random J. Developer <random@developer.example.org>
+```
 
-Note: We are aware that scanning and emailing documents is not the most efficient way to handle them, and we're working on an improved, web-browser
-based system for electronically executing CLAs. Stay tuned on that front.
+You must use your real name (sorry, no pseudonyms, and no anonymous contributions).
 
 ### Producing changes (patches) for BDE ###
 
