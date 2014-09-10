@@ -50,7 +50,7 @@ The [`bslma_allocator`](http://github.com/bloomberg/bsl/blob/master/groups/bsl/b
     }
 ```
 
-A larger example of how to use this syntax is [here](http://github.com/bloomberg/bsl/blob/master/samples/object_pool/objectpool.h#L106).
+A larger example of how to use this syntax is [here](http://github.com/bloomberg/bsl/blob/master/samples/object_pool/pkg_objectpool.h).
 
 Each BDE class that allocates memory requires an allocator at construction.  This allocator argument provides clients fine-grained control over the memory usage of individual objects by substituting the default allocator with an object-specific alternative.  Clients can write their own, customized allocator classes, and use those customized allocators with the BDE classes.
 
@@ -102,7 +102,7 @@ The [`bdlma`](http://github.com/bloomberg/bdl/tree/master/groups/bdl/bdlma) pack
 
 ### Creating a Type that Uses `bslma::Allocator`
 
-If objects of a class allocate memory (or contain data members that do) then having all constructors of that class accept the address of a [`bslma::Allocator`](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bslma/bslma_allocator.h#L398) object as an argument allows its clients to control how those objects allocate memory. An example of this is provided by showing the creators of a [`Customer`](http://github.com/bloomberg/bsl/blob/master/samples/customer/customer.h#L70) class that stores the first and last names of a customer as `bsl::string` objects and the various account numbers of that customer using a `bsl::vector`:
+If objects of a class allocate memory (or contain data members that do) then having all constructors of that class accept the address of a [`bslma::Allocator`](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bslma/bslma_allocator.h#L398) object as an argument allows its clients to control how those objects allocate memory. An example of this is provided by showing the creators of a [`Customer`](http://github.com/bloomberg/bsl/blob/master/samples/customer/pkg_customer.h#L129) class that stores the first and last names of a customer as `bsl::string` objects and the various account numbers of that customer using a `bsl::vector`:
 
 ```c++
     Customer(bslma::Allocator *basicAllocator = 0);
@@ -164,7 +164,7 @@ Since the `Customer` class contains members that allocate memory, it can associa
     }
 ```
 
-The complete `Customer` class interface and implementation is provided [here](http://github.com/bloomberg/bsl/blob/master/samples/customer/customer.h#L70).
+The complete `Customer` class interface and implementation is provided [here](http://github.com/bloomberg/bsl/blob/master/samples/customer/pkg_customer.h).
 
 ### Implementing Templates That May Be Supplied Allocating Types
 
@@ -194,11 +194,11 @@ When writing templatized code that may be parameterized on types that allocate m
     }
 ```
 
-For further details refer to the `bslma_usesbslmaallocator` component. A complete example that uses the `UsesBslmaAllocator` trait is provided [here](http://github.com/bloomberg/bsl/blob/master/samples/object_pool/objectpool.h#L127).
+For further details refer to the `bslma_usesbslmaallocator` component. A complete example that uses the `UsesBslmaAllocator` trait is provided [here](http://github.com/bloomberg/bsl/blob/master/samples/object_pool/pkg_objectpool.h).
 
 ### Implementing a Customized Allocator
 
-Since [`bslma::Allocator`](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bslma/bslma_allocator.h#L398) is a protocol, users can create their own concrete implementations for object-specific situations.  A complete example of a concrete implementation that allocates memory from a user-supplied buffer and reverts to an allocator specified at construction if that buffer is exhausted is provided [here](http://github.com/bloomberg/bsl/blob/master/samples/buffer_allocator/bufferallocator.h).
+Since [`bslma::Allocator`](http://github.com/bloomberg/bsl/blob/master/groups/bsl/bslma/bslma_allocator.h#L398) is a protocol, users can create their own concrete implementations for object-specific situations.  A complete example of a concrete implementation that allocates memory from a user-supplied buffer and reverts to an allocator specified at construction if that buffer is exhausted is provided [here](http://github.com/bloomberg/bsl/blob/master/samples/buffer_allocator/pkg_bufferallocator.h).
 
 ### Using Allocating Types with Containers
 
