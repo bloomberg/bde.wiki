@@ -5,12 +5,6 @@ tracker](http://github.com/bloomberg/bsl/issues),
 below are some additional http://github.com/bloomberg/bsl/issues that may experienced on some
 platforms while building, testing or using BSL.
 
-* 'bsl' fails to compile using Xcode 5
-
-The 'bsl' package group will fail to compile when using Xcode 5. This issue is
-currently being investigated. See the relevant open issues in the Issues page
-for more details (in particular #92 and #102). For now, please use Xcode 4 instead.
-
 * Virtualization causes bsls_atomic.t cases 7/8 to appear to hang
 
 When these test cases are run in a virtual machine, they
