@@ -53,6 +53,11 @@ features of the rest of BSL.  Some of the highlights of BSL include:
     * Support for testing those defensive checks ("negative testing")
     * (see [`bsls_assert`](http://bloomberg.github.com/bde/group__bsls__assert.html) and [`bsls_asserttest`](http://bloomberg.github.com/bde/group__bsls__asserttest.html))
 
+* A modular system for defining hash functions
+  * Based on [C++ ISO Proposal N3980](http://isocpp.org/files/papers/n3980.html)
+  * Enhances the C++ standard defined mechanism for defining hash functions
+  * See [bslh](https://github.com/bloomberg/bde/blob/master/groups/bsl/bslh/doc/bslh.txt)
+
 * A facility for testing generic container instantiations with a range of troublesome types
     * (see [`bsltf`](http://bloomberg.github.com/bde/group__bsltf.html))
 
@@ -66,15 +71,15 @@ facilities needed for common development tasks.  For example, date
 and time types, specialized containers, thread pools, event schedulers, and
 file system utilities.  The current highlights of BDL include:
 
+* Value types and utilities for manipulating dates and times.
+  * Of particular note [bdlt::Date](https://github.com/bloomberg/bde/blob/master/groups/bdl/bdlt/bdlt_date.h), [bdlt::Datetime](https://github.com/bloomberg/bde/blob/master/groups/bdl/bdlt/bdlt_datetime.h), [bdlt::CurrentTime](https://github.com/bloomberg/bde/blob/master/groups/bdl/bdlt/bdlt_currenttime.h)
+  * See [bdlt](https://github.com/bloomberg/bde/blob/master/groups/bdl/bdlt/doc/bdlt.txt)
+
 * Additional concrete implementations of the allocator interface defined in BSL
-    * `BufferedSequentialAllocator` provides a concrete allocator that allocates (or returns) memory from a client supplied buffer
-    * `GuardedAllocator` provides an allocator that assists in discovering memory corruption
     * (see [`bdlma`](http://bloomberg.github.com/bde/group__bdlma.html))
+
 * Value types and utilities that support decimal floating point arithmetic (IEEE754-2008) (see [`bdldfp`](http://bloomberg.github.com/bde/group__bdldfp.html) and [`bdldfp_decimal`](http://bloomberg.github.com/bde/group__bdldfp__decimal.html))
     * These types are is useful where exact representations of decimal fractions are required (e.g., financial transactions). 
-    * The provided interfaces  are based on the TR from the C++ Standards Committee: [Decimal Types for C++](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2009/n2849.pdf) 
-    * The implementation utilizes the [decNumber](http://speleotrove.com/decimal/decnumber.html) library, and and compiler native types (including hardware support) where available.
-
 
 Getting Started
 ===============
