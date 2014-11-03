@@ -35,7 +35,7 @@ to follow:
 
 * Ensure that your contribution is in its own branch in your fork of the BDE repository (no other changes should be in the branch).
 * Each commit in your branch that you are submitting must have *your* email address as the 'author'. If you are contributing on behalf of your employer (for example, if you are a Bloomberg employee) your commits must have your corporate email address in the 'author' field. If you need to configure this specifically for your clone of the BDE repository (because you also work on other projects using ```git```), use ```git config user.email <address>``` in that repository clone to set the address for that single clone.
-* Each commit in your branch must include a Signed-Off-By line indicating your acceptance of the contribution terms outlined above. This can be added by Git itself, by including the '-s' command line argument when you run 'git commit'.
+* Each commit in your branch must include a Signed-Off-By line indicating your acceptance of the contribution terms outlined above. This can be added by Git itself, by including the ```-s``` command line argument when you run ```git commit```.
 * Use ```git rebase``` to ensure that your contribution applies cleanly to the *current* HEAD of the ```master``` branch in the BDE repository. This also provides a good opportunity to 'squash' any commits in your branch that you'd rather not have live on in infamy!
 * Create a GitHub 'pull request' for your branch, and select the ```submissions``` branch in the BDE repository as the target branch. We use
 this branch as the target for pull requests to avoid mistaken merges into the ```master``` branch. If you submit a pull request targeted at
