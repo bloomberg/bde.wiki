@@ -29,7 +29,7 @@ We contend that the *component*, and not the *class*, is the appropriate unit
 of both logical and physical design.  Without hindering conventional
 class-level design, components provide the "real estate" on which to
 encapsulate closely related logical entities while admitting consideration of
-essential physical http://github.com/bloomberg/bsl/issues that routinely impact design decisions.
+essential physical http://github.com/bloomberg/bde/issues that routinely impact design decisions.
 
 ###Component Design Rules
 
@@ -206,7 +206,7 @@ characters that uniquely distinguish the package within its group.
 Questions, Comments, and Feedback
 ===============================
 If you have questions, comments, suggestions for improvement or any other inquiries regarding BDE or this wiki, feel free to open an issue
-in the [issue tracker](http://github.com/bloomberg/bsl/issues).
+in the [issue tracker](http://github.com/bloomberg/bde/issues).
 
 ___
 <a rel="license" href="http://creativecommons.org/licenses/by-sa/3.0/deed.en_US"><img alt="Creative Commons License" style="border-width:0" src="http://i.creativecommons.org/l/by-sa/3.0/80x15.png" /></a>&nbsp;&nbsp;<span xmlns:dct="http://purl.org/dc/terms/" href="http://purl.org/dc/dcmitype/Text" property="dct:title" rel="dct:type">BDE Wiki</span> by <a xmlns:cc="http://creativecommons.org/ns#" href="http://bloomberg.com/company" property="cc:attributionName" rel="cc:attributionURL">Bloomberg Finance L.P.</a> is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/3.0/deed.en_US">Creative Commons Attribution-ShareAlike 3.0 Unported License</a>.

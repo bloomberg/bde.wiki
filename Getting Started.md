@@ -138,12 +138,12 @@ will need to execute the script using python26 instead of just python.
 
 ## Known Issues ##
 
-See the [issue tracker](http://github.com/bloomberg/bsl/issues) and the [Known Issues](Known-Issues) page for documentation of any known issues building, testing or using BDE on its supported platforms.
+See the [issue tracker](http://github.com/bloomberg/bde/issues) and the [Known Issues](Known-Issues) page for documentation of any known issues building, testing or using BDE on its supported platforms.
 
 Questions, Comments, and Feedback
 ===============================
 If you have questions, comments, suggestions for improvement or any other inquiries regarding BDE or this wiki, feel free to open an issue
-in the [issue tracker](http://github.com/bloomberg/bsl/issues).
+in the [issue tracker](http://github.com/bloomberg/bde/issues).
 
 ___
 <a rel="license" href="http://creativecommons.org/licenses/by-sa/3.0/deed.en_US"><img alt="Creative Commons License" style="border-width:0" src="http://i.creativecommons.org/l/by-sa/3.0/80x15.png" /></a>&nbsp;&nbsp;<span xmlns:dct="http://purl.org/dc/terms/" href="http://purl.org/dc/dcmitype/Text" property="dct:title" rel="dct:type">BDE Wiki</span> by <a xmlns:cc="http://creativecommons.org/ns#" href="http://bloomberg.com/company" property="cc:attributionName" rel="cc:attributionURL">Bloomberg Finance L.P.</a> is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/3.0/deed.en_US">Creative Commons Attribution-ShareAlike 3.0 Unported License</a>.

@@ -133,4 +133,4 @@ additional memory-allocators, which we aim to provide in 2014.
 Questions, Comments, and Feedback
 ===============================
 If you have questions, comments, suggestions for improvement or any other inquiries regarding BSL or this wiki, feel free to open an issue
-in the [issue tracker](http://github.com/bloomberg/bsl/issues).
+in the [issue tracker](http://github.com/bloomberg/bde/issues).
