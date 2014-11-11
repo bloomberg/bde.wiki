@@ -14,9 +14,9 @@ Although standard allocators provide users great control on how containers can a
 
 ## `bslma::Allocator` protocol
 
-BDE provides allocators and container implementations that solve the issues mentioned above.  BDE provides an allocator [*protocol*](http://github.com/bloomberg/bde/blob/master/groups/bsl/bsldoc/bsldoc_glossary.h#L177) and concrete allocator implementations that can be passed as constructor arguments (not as template parameters) to all objects that allocate memory.  The type of an object is unaffected by the passed-in allocator and the user has full control over the scope of an allocator instance.  As the model specifies a [*protocol*](http://github.com/bloomberg/bde/blob/master/groups/bsl/bsldoc/bsldoc_glossary.h#L177), it is easier to create concrete implementations and use them.  The allocator model requires all elements (data members) of a container (object) to use the same allocator as the container (object).  Also, the allocator is not transferred on copy construction.
+BDE provides allocators and container implementations that solve the issues mentioned above.  BDE provides an allocator [*protocol*](http://bloomberg.github.io/bde/group__bsldoc__glossary.html#3.1.13) and concrete allocator implementations that can be passed as constructor arguments (not as template parameters) to all objects that allocate memory.  The type of an object is unaffected by the passed-in allocator and the user has full control over the scope of an allocator instance.  As the model specifies a [*protocol*](http://bloomberg.github.io/bde/group__bsldoc__glossary.html#3.1.13), it is easier to create concrete implementations and use them.  The allocator model requires all elements (data members) of a container (object) to use the same allocator as the container (object).  Also, the allocator is not transferred on copy construction.
 
-[`bslma::Allocator`](http://github.com/bloomberg/bde/blob/master/groups/bsl/bslma/bslma_allocator.h#L398) is a [protocol](http://github.com/bloomberg/bde/blob/master/groups/bsl/bsldoc/bsldoc_glossary.h#L177) for memory allocation mechanisms.  The interface of this class includes two virtual methods [`allocate`](http://github.com/bloomberg/bde/blob/master/groups/bsl/bslma/bslma_allocator.h#L427) and [`deallocate`](http://github.com/bloomberg/bde/blob/master/groups/bsl/bslma/bslma_allocator.h#L438) whose signatures are:
+[`bslma::Allocator`](http://github.com/bloomberg/bde/blob/master/groups/bsl/bslma/bslma_allocator.h#L398) is a [protocol](http://bloomberg.github.io/bde/group__bsldoc__glossary.html#3.1.13) for memory allocation mechanisms.  The interface of this class includes two virtual methods [`allocate`](http://github.com/bloomberg/bde/blob/master/groups/bsl/bslma/bslma_allocator.h#L427) and [`deallocate`](http://github.com/bloomberg/bde/blob/master/groups/bsl/bslma/bslma_allocator.h#L438) whose signatures are:
 
 ```c++
     virtual void *allocate(size_type size) = 0;
@@ -78,7 +78,7 @@ Three derived allocators are provided in the [`bslma`](http://github.com/bloombe
 
 ## 'bdlma::ManagedAllocator' protocol
 
-The [`bdlma::ManagedAllocator`](http://github.com/bloomberg/bdl/blob/master/groups/bdl/bdlma/bdlma_managedallocator.h#L345), introduces a new allocator [protocol](http://github.com/bloomberg/bde/blob/master/groups/bsl/bsldoc/bsldoc_glossary.h#L177), that derives from and extends the [`bslma::Allocator`](http://github.com/bloomberg/bde/blob/master/groups/bsl/bslma/bslma_allocator.h#L398) [protocol](http://github.com/bloomberg/bde/blob/master/groups/bsl/bsldoc/bsldoc_glossary.h#L177) by adding a method to release all allocated memory at once.  Derived implementations of this [protocol](http://github.com/bloomberg/bde/blob/master/groups/bsl/bsldoc/bsldoc_glossary.h#L177) can be used for allocating temporary memory and can be made efficient by skipping the deallocation of individual memory blocks. 
+The [`bdlma::ManagedAllocator`](http://github.com/bloomberg/bdl/blob/master/groups/bdl/bdlma/bdlma_managedallocator.h#L345), introduces a new allocator [protocol](http://bloomberg.github.io/bde/group__bsldoc__glossary.html#3.1.13), that derives from and extends the [`bslma::Allocator`](http://github.com/bloomberg/bde/blob/master/groups/bsl/bslma/bslma_allocator.h#L398) [protocol](http://bloomberg.github.io/bde/group__bsldoc__glossary.html#3.1.13) by adding a method to release all allocated memory at once.  Derived implementations of this [protocol](http://bloomberg.github.io/bde/group__bsldoc__glossary.html#3.1.13) can be used for allocating temporary memory and can be made efficient by skipping the deallocation of individual memory blocks. 
 
 The signature of the ['release'](http://github.com/bloomberg/bdl/blob/master/groups/bdl/bdlma/bdlma_managedallocator.h#L352) method is:
 ```c++
@@ -249,7 +249,7 @@ If an object that allocates memory is returned by-value then care must be taken 
 
 ### Thread-Safety
 
-All [`bslma`](http://github.com/bloomberg/bde/tree/master/groups/bsl/bslma/doc/bslma.txt) allocators (except the [`bslma::TestAllocator`] (http://github.com/bloomberg/bde/blob/master/groups/bsl/bslma/bslma_testallocator.h#L299)) are [*fully thread-safe*](http://github.com/bloomberg/bde/blob/master/groups/bsl/bsldoc/bsldoc_glossary.h#L121).
+All [`bslma`](http://github.com/bloomberg/bde/tree/master/groups/bsl/bslma/doc/bslma.txt) allocators (except the [`bslma::TestAllocator`] (http://github.com/bloomberg/bde/blob/master/groups/bsl/bslma/bslma_testallocator.h#L299)) are [*fully thread-safe*](http://bloomberg.github.io/bde/group__bsldoc__glossary.html#3.1.7).
 
 ## Questions, Comments, and Feedback
 
