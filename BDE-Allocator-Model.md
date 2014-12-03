@@ -78,25 +78,25 @@ Three derived allocators are provided in the [`bslma`](http://github.com/bloombe
 
 ## 'bdlma::ManagedAllocator' protocol
 
-The [`bdlma::ManagedAllocator`](http://github.com/bloomberg/bdl/blob/master/groups/bdl/bdlma/bdlma_managedallocator.h#L345), introduces a new allocator [protocol](http://bloomberg.github.io/bde/group__bsldoc__glossary.html#3.1.13), that derives from and extends the [`bslma::Allocator`](http://github.com/bloomberg/bde/blob/master/groups/bsl/bslma/bslma_allocator.h#L398) [protocol](http://bloomberg.github.io/bde/group__bsldoc__glossary.html#3.1.13) by adding a method to release all allocated memory at once.  Derived implementations of this [protocol](http://bloomberg.github.io/bde/group__bsldoc__glossary.html#3.1.13) can be used for allocating temporary memory and can be made efficient by skipping the deallocation of individual memory blocks. 
+The [`bdlma::ManagedAllocator`](http://github.com/bloomberg/bde/blob/master/groups/bdl/bdlma/bdlma_managedallocator.h#L345), introduces a new allocator [protocol](http://bloomberg.github.io/bde/group__bsldoc__glossary.html#3.1.13), that derives from and extends the [`bslma::Allocator`](http://github.com/bloomberg/bde/blob/master/groups/bsl/bslma/bslma_allocator.h#L398) [protocol](http://bloomberg.github.io/bde/group__bsldoc__glossary.html#3.1.13) by adding a method to release all allocated memory at once.  Derived implementations of this [protocol](http://bloomberg.github.io/bde/group__bsldoc__glossary.html#3.1.13) can be used for allocating temporary memory and can be made efficient by skipping the deallocation of individual memory blocks. 
 
-The signature of the ['release'](http://github.com/bloomberg/bdl/blob/master/groups/bdl/bdlma/bdlma_managedallocator.h#L352) method is:
+The signature of the ['release'](http://github.com/bloomberg/bde/blob/master/groups/bdl/bdlma/bdlma_managedallocator.h#L352) method is:
 ```c++
     virtual void release() = 0;
         // Release all memory currently allocated through this allocator.
 ```
 
-Refer to the [`bdlma_managedallocator`](http://github.com/bloomberg/bdl/blob/master/groups/bdl/bdlma/bdlma_managedallocator.h) component for more information.
+Refer to the [`bdlma_managedallocator`](http://github.com/bloomberg/bde/blob/master/groups/bdl/bdlma/bdlma_managedallocator.h) component for more information.
 
 ## BDL-Provided `bdlma::ManagedAllocator` Derived Classes
 
-The [`bdlma`](http://github.com/bloomberg/bdl/tree/master/groups/bdl/bdlma) package provides three derived [`bdlma::ManagedAllocator`](http://github.com/bloomberg/bdl/blob/master/groups/bdl/bdlma/bdlma_managedallocator.h) allocators:
+The [`bdlma`](http://github.com/bloomberg/bdl/tree/master/groups/bdl/bdlma) package provides three derived [`bdlma::ManagedAllocator`](http://github.com/bloomberg/bde/blob/master/groups/bdl/bdlma/bdlma_managedallocator.h) allocators:
 
-* [`BufferedSequentialAllocator`](http://github.com/bloomberg/bdl/blob/master/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.h#L210): This class provides a fast allocator that dispenses heterogeneous blocks of memory (of varying, user-specified sizes) from an external buffer whose address and size (in bytes) are supplied at construction. Refer to the [`bdlma_bufferedsequentialallocator`](http://github.com/bloomberg/bdl/blob/master/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.h) component for more information.
+* [`BufferedSequentialAllocator`](http://github.com/bloomberg/bde/blob/master/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.h#L210): This class provides a fast allocator that dispenses heterogeneous blocks of memory (of varying, user-specified sizes) from an external buffer whose address and size (in bytes) are supplied at construction. Refer to the [`bdlma_bufferedsequentialallocator`](http://github.com/bloomberg/bde/blob/master/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.h) component for more information.
 
-* [`MultipoolAllocator`](http://github.com/bloomberg/bdl/blob/master/groups/bdl/bdlma/bdlma_multipoolallocator.h#L625): This class maintains a configurable number of ['bdlma::Pool'](http://github.com/bloomberg/bdl/blob/master/groups/bdl/bdlma/bdlma_pool.h#L301) objects, each dispensing maximally-aligned memory blocks of a unique size. Refer to the [`bdlma_multipoolallocator`](http://github.com/bloomberg/bdl/blob/master/groups/bdl/bdlma/bdlma_multipoolallocator.h) component for more information.
+* [`MultipoolAllocator`](http://github.com/bloomberg/bde/blob/master/groups/bdl/bdlma/bdlma_multipoolallocator.h#L625): This class maintains a configurable number of ['bdlma::Pool'](http://github.com/bloomberg/bde/blob/master/groups/bdl/bdlma/bdlma_pool.h#L301) objects, each dispensing maximally-aligned memory blocks of a unique size. Refer to the [`bdlma_multipoolallocator`](http://github.com/bloomberg/bde/blob/master/groups/bdl/bdlma/bdlma_multipoolallocator.h) component for more information.
 
-* [`SequentialAllocator`](http://github.com/bloomberg/bdl/blob/master/groups/bdl/bdlma/bdlma_sequentialallocator.h#L236): This class provides a fast allocator that dispenses heterogeneous blocks of memory (of varying, user-specified sizes) from a sequence of dynamically-allocated buffers. Refer to the [`bdlma_sequentialallocator`](http://github.com/bloomberg/bdl/blob/master/groups/bdl/bdlma/bdlma_sequentialallocator.h) component for more information.
+* [`SequentialAllocator`](http://github.com/bloomberg/bde/blob/master/groups/bdl/bdlma/bdlma_sequentialallocator.h#L236): This class provides a fast allocator that dispenses heterogeneous blocks of memory (of varying, user-specified sizes) from a sequence of dynamically-allocated buffers. Refer to the [`bdlma_sequentialallocator`](http://github.com/bloomberg/bde/blob/master/groups/bdl/bdlma/bdlma_sequentialallocator.h) component for more information.
 
 ## Using BDE Allocators
 
@@ -206,9 +206,9 @@ Often objects that allocate memory are stored within standard containers. To all
 
 ### Allocating memory from a user-supplied buffer
 
-[bdlma::BufferedSequentialAllocator](http://github.com/bloomberg/bdl/blob/master/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.h#L210) allows users to supply a buffer used for allocating memory.
+[bdlma::BufferedSequentialAllocator](http://github.com/bloomberg/bde/blob/master/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.h#L210) allows users to supply a buffer used for allocating memory.
 
-Functions often create short-lived containers that allocate memory from the heap.  This is expensive and unnecessary since the memory is short-lived.  The simple code snippet below shows how to create a [bdlma::BufferedSequentialAllocator](http://github.com/bloomberg/bdl/blob/master/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.h#L210) to that uses memory from the stack:
+Functions often create short-lived containers that allocate memory from the heap.  This is expensive and unnecessary since the memory is short-lived.  The simple code snippet below shows how to create a [bdlma::BufferedSequentialAllocator](http://github.com/bloomberg/bde/blob/master/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.h#L210) to that uses memory from the stack:
 
 ```c++
     const int BUFFER_SIZE = 1024;
