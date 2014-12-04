@@ -113,7 +113,7 @@ to begin building a knowledge base to help new users of BDE get started with the
 In addition, we're excited to see what the community of developers who want to help improve and extend BDE can bring to the equation.
 If you are interested in contributing to BDE itself, see [Contributing to BDE](wiki/Contributing-to-BDE) to get started.
 
-To request an account for our phabricator instance, [https://review.openbloomberg.com], just ask on any issue or pull request.
+To request an account for our phabricator instance, https://review.openbloomberg.com, just ask on any issue or pull request.
 
 Future Plans
 ============
