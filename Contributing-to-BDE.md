@@ -47,6 +47,13 @@ will be pulled into the internal development systems at Bloomberg, where it will
 ensure it does not cause any regressions or unexpected behavior. When this process is complete, the contribution will be merged to ```master```
 and your pull request will be closed. (Note that it will be closed, not merged, because it was intentionally targeted at the ```submissions``` branch).
 
+### Code-Review Accountss ###
+Code reviews for very simple submissions may be handled on github, but more complex code reviews will be performed on BDE's phabricator instance:  https://review.openbloomberg.com
+
+https://review.openbloomberg.com is **read-only by default**. To update a review you need to be logged in.  To request an account, just ask on any issue or pull request.
+
+The login page is here: https://review.openbloomberg.com/login
+
 ### Final comments ###
 
 Finally, note that the BDE libraries are in active use within
