@@ -47,12 +47,26 @@ will be pulled into the internal development systems at Bloomberg, where it will
 ensure it does not cause any regressions or unexpected behavior. When this process is complete, the contribution will be merged to ```master```
 and your pull request will be closed. (Note that it will be closed, not merged, because it was intentionally targeted at the ```submissions``` branch).
 
-### Code-Review Accountss ###
+### Code-Review Accounts ###
 Code reviews for very simple submissions may be handled on github, but more complex code reviews will be performed on BDE's phabricator instance:  https://review.openbloomberg.com
 
 https://review.openbloomberg.com is **read-only by default**. To update a review you need to be logged in.  To request an account, just ask on any issue or pull request.
 
 The login page is here: https://review.openbloomberg.com/login
+
+### How to Create a Phabricator Review ###
+
+For complex submissions, we may ask you to create a Phabricator review yourself.
+
+1. Install Arcanist.  Instructions are available on the [Arcanist website](https://secure.phabricator.com/book/phabricator/article/arcanist_quick_start/#install-arcanist).  Follow the instructions listed under: "Install Arcanist" and "Install Arcanist Credentials."  You will not need to configure your project, since BDE has already been configured to work with Arcanist.
+
+2. Each time you want to submit or update a review, check out the branch that contains your work, and run the following Arcanist command:
+
+```
+    $ arc diff
+```
+
+For more details, see the [Arcanist User's Guide](https://secure.phabricator.com/diviner/find/?name=Arcanist_User_Guide%3A_arc_diff&type=article&jump=1).
 
 ### Final comments ###
 
