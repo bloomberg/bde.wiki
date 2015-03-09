@@ -90,7 +90,7 @@ Refer to the [`bdlma_managedallocator`](http://github.com/bloomberg/bde/blob/mas
 
 ## BDL-Provided `bdlma::ManagedAllocator` Derived Classes
 
-The [`bdlma`](http://github.com/bloomberg/bdl/tree/master/groups/bdl/bdlma) package provides three derived [`bdlma::ManagedAllocator`](http://github.com/bloomberg/bde/blob/master/groups/bdl/bdlma/bdlma_managedallocator.h) allocators:
+The [`bdlma`](http://github.com/bloomberg/bde/tree/master/groups/bdl/bdlma) package provides three derived [`bdlma::ManagedAllocator`](http://github.com/bloomberg/bde/blob/master/groups/bdl/bdlma/bdlma_managedallocator.h) allocators:
 
 * [`BufferedSequentialAllocator`](http://github.com/bloomberg/bde/blob/master/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.h#L210): This class provides a fast allocator that dispenses heterogeneous blocks of memory (of varying, user-specified sizes) from an external buffer whose address and size (in bytes) are supplied at construction. Refer to the [`bdlma_bufferedsequentialallocator`](http://github.com/bloomberg/bde/blob/master/groups/bdl/bdlma/bdlma_bufferedsequentialallocator.h) component for more information.
 
