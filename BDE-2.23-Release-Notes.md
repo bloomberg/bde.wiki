@@ -42,6 +42,10 @@ These provide a *partial* implementation of those C++11 types.
 
 * *Not Yet Supported*: Callable references to functors and functions.
 
+`bdlc_packedintarray`
+---------------------
+A new component, `bdlc_packedintarray` provides a space efficient value-semantic array of integral values.   The implementation is designed to reduce dynamic memory usage by storing its contents differently according to the magnitude of values placed within it.
+
 `bsl::hashAppend` for `bsl::pair`
 ---------------------------------
 BDE 2.23.0 provides an implementation of `bsl::hashAppend`, and by extension
