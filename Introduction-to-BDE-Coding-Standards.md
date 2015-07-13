@@ -4,7 +4,7 @@ Introduction to BDE Coding Standards
 Coding Standards Document
 =========================
 The coding standards used in the BDE libraries can be found here:
-[BDE Coding Standards](bdestds.pdf).
+[BDE Coding Standards](CodingStandards.pdf).
 
 Why a Coding Standard?
 ======================
