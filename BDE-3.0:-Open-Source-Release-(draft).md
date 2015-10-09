@@ -35,9 +35,9 @@ Package  | Status          | Purpose
 `balxml` | Incomplete      | Messaging, XML    [2]
 `bdlat`  | Incomplete      | Messaging types   [2]
          |                 |
-`balb`   | Not Recommended | Process control via named pipes
-`bslmt`  | Not Recommended | C++03-compatible platform-independent thread library [3]
-`btl*`   | Not Recommended | Network transport library [4]
+`balb`   | Not-Recommended | Process control via named pipes
+`bslmt`  | Not-Recommended | C++03-compatible platform-independent thread library [3]
+`btl*`   | Not-Recommended | Network transport library [4]
 
 ## Legend
 
