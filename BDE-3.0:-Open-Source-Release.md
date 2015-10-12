@@ -21,11 +21,11 @@ Package  | Status          | Purpose
 -------- | --------------- | --------------------------------------------------
 `ball`   | Recommended     | Logging
 `balst`  | Recommended     | Stacktraces (debugging)
-`baltzo` | Recommended     | Olsen timezone information
+`baltzo` | Recommended     | Olson (tz) timezone information
 `bdlcc`  | Recommended     | Specialized thread-safe containers
 `bdlc`   | Recommended     | Specialized containers
 `bdlb`   | Recommended     | Assorted utility classes
-`bdlde`  | Recommended     | Widely used encodings (e.g., base64, md5)
+`bdlde`  | Recommended     | Widely used encodings (e.g., base64, md5, utf-8, utf-16)
 `bdlmt`  | Recommended     | Thread pools and time-based event scheduling
 `bdlsb`  | Recommended     | `std::streambuf` imps. for user-supplied memory
          |                 |
@@ -45,7 +45,7 @@ Package  | Status          | Purpose
 
  * **Incomplete**     : Will be useful after open-source release of additional,
                         related software (e.g., additional components, code 
-                        generator)
+                        generators)
 
  * **Not Recommended**: A package not recommended for new development as there
                         is a more standard, or more fully featured open-source
