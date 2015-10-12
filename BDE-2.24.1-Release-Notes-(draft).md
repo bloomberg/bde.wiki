@@ -1,5 +1,5 @@
-09/25/2015 BDE 2.24.1 Release Notes (draft)
-===========================================
+09/25/2015 BDE 2.24.1 Release Notes
+===================================
 * [BDE 2.24.1 Release](#bde-2.24.1-release)
     * [New: `bslmf_movableref`](#new-bslmf_movableref)
     + [C++11 Forwarding Headers](#c11-forwarding-headers)
