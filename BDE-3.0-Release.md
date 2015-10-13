@@ -24,7 +24,7 @@ Package  | Status          | Purpose
 `baltzo` | Recommended     | Olson (tz) timezone information
 `bdlcc`  | Recommended     | Specialized thread-safe containers
 `bdlc`   | Recommended     | Specialized containers
-`bdlb`   | Recommended     | Assorted utility classes
+`bdlb`   | Recommended     | Assorted utility classes (bit-utilities, variant, nullable-value, etc)
 `bdlde`  | Recommended     | Widely used encodings (e.g., base64, md5, utf-8, utf-16)
 `bdlmt`  | Recommended     | Thread pools and time-based event scheduling
 `bdlsb`  | Recommended     | `std::streambuf` imps. for user-supplied memory
