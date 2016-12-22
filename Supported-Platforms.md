@@ -25,21 +25,18 @@ All distributions supported using **32-bit x86** or **64-bit x86_64** processors
 Microsoft Windows
 -----------------
 
-BDE has been [built](Building-BDE-On-Microsoft-Windows) and tested on various versions of Microsoft Windows. BDE requires Visual Studio 2008 or Visual Studio 2010 or
-Visual Studio Express for C++ 2010.
+BDE has been [built](Building-BDE-On-Microsoft-Windows) and tested on various versions of Microsoft Windows. BDE requires Visual Studio 2010, Visual Studio 2013, or Visual Studio 2016.
 
 Unix
 ----
 
 BDE has been built and tested on a number of Unix and Unix-derived platforms.
 
-* **[Apple Mac OS X](Building-BDE-On-Mac-OS-X)** 10.6 64-bit x86_64 with Xcode 4.4 (deprecated), 10.8 64-bit x64_64 with Xcode 4.5 (current, and using Clang-based compiler only)
+* **[Apple Mac OS X](Building-BDE-On-Mac-OS-X)** Darwin Kernel 15.3 (El Capitan) with Apple LLVM version 7.3.0 (clang-703.0.28) (xcode 7.3)
 
-* **[Solaris 10 (SunOS 5.10)](Building-BDE-On-Oracle-Solaris)** on 64-bit SPARC with either Sun Studio 12 or GCC 4.3.x
+* **[Solaris 10 (SunOS 5.11)](Building-BDE-On-Oracle-Solaris)** on 64-bit SPARC with either Sun Studio 12.2
 
-* **[IBM AIX 6.1](Building-BDE-On-IBM-AIX)** 64-bit POWER with IBM XL C++ 10.1
-
-    Note: Building `bslstl_list.t` on IBM AIX currently requires `pmr21426`.
+* **[IBM AIX 6.1](Building-BDE-On-IBM-AIX)** 64-bit POWER with IBM XL C++ 12.01.0000.0012
 
 Questions, Comments, and Feedback
 ===============================
