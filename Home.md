@@ -25,7 +25,7 @@ Goals and Benefits of BDE
 BDE aims to provide libraries that meet superior standards in terms of their
 design, documentation, and testing (see [Mission Statement](wiki/Mission-Statement)).
 Every component (i.e., `.h`/`.cpp` file pair) provides thorough component-, class-, and
-method-level documentation (see [Online Library Documentation](http://bloomberg.github.com/bde), including a compilable example for using that type.  Every component also
+method-level documentation (see [Online Library Documentation](http://bloomberg.github.com/bde)), including a compilable example for using that type.  Every component also
 has a thorough test-driver that tests every public method of that component
 through a comprehensive range of input
 (see [`bslstl_map.t.cpp`](http://github.com/bloomberg/bde/blob/master/groups/bsl/bslstl/bslstl_map.t.cpp)).
