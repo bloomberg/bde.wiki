@@ -15,7 +15,7 @@ implementations for portions of the C++ standard library, particularly the
 container types, as well as a suite of system utilities, meta-functions, and
 algorithms needed to build such containers.
 
-BDL (BDE Development Library) , the second BDE library currently provides
+BDL (BDE Development Library), the second BDE library currently provides
 concrete allocator implementations.  This library is under active development and will
 eventually contain a collection of tools appropriate for a low-level library
 and application development.
@@ -25,8 +25,7 @@ Goals and Benefits of BDE
 BDE aims to provide libraries that meet superior standards in terms of their
 design, documentation, and testing (see [Mission Statement](wiki/Mission-Statement)).
 Every component (i.e., `.h`/`.cpp` file pair) provides thorough component-, class-, and
-method-level documentation (see [Online Library Documentation](http://bloomberg.github.com/bde)
-, including a compilable example for using that type.  Every component also
+method-level documentation (see [Online Library Documentation](http://bloomberg.github.com/bde), including a compilable example for using that type.  Every component also
 has a thorough test-driver that tests every public method of that component
 through a comprehensive range of input
 (see [`bslstl_map.t.cpp`](http://github.com/bloomberg/bde/blob/master/groups/bsl/bslstl/bslstl_map.t.cpp)).
@@ -107,7 +106,7 @@ Community Involvement
 =====================
 One of our goals in publishing BDE is to encourage others to use these tools and adopt them
 in their software development processes. In the next few weeks, we'll be making various community tools available, including
-discussion forums/mailing lists, continuous integration infrastructure, and we'll be answering BDE questions on StackOverflow
+discussion forums/mailing lists, continuous integration infrastructure, and we'll be answering BDE questions on Stack Overflow
 to begin building a knowledge base to help new users of BDE get started with their projects.
 
 In addition, we're excited to see what the community of developers who want to help improve and extend BDE can bring to the equation.
