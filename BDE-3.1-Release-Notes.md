@@ -17,10 +17,10 @@ changes that are concomitant with the increased precision:
  
 * The size of each class has increased by four bytes:
 
-      |Class                    | Old Size | New Size |
-      |:------------------------|---------:|---------:|
-      |`bdlt::Time`             |  4 bytes |  8 bytes |
-      |`bdlt::DatetimeInterval` |  8 bytes | 12 bytes |
+    |Class                    | Old Size | New Size |
+    |:------------------------|---------:|---------:|
+    |`bdlt::Time`             |  4 bytes |  8 bytes |
+    |`bdlt::DatetimeInterval` |  8 bytes | 12 bytes |
 
 * The output format of the `print` method and free `operator<<` methods now show six
   decimal places for the time value.  (Previously, three decimal places were
