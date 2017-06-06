@@ -1,18 +1,13 @@
-BDE 3.1.x: Release Notes
-======================================
-* [Schedule]
-* [BDE 3.1.x Highlights]
+# BDE 3.1: Release Notes
 
-Schedule
-========
-* The BDE team is pleased to announce that the BDE Release 3.1.3 production
-  patch was completed on **Monday, May 15, 2017**
+## Schedule
 
-BDE 3.1.x Highlights
-====================
+The BDE team is pleased to announce that the BDE Release 3.1 was completed on **Monday, May 15, 2017**
 
-`bdlt::Time` and `bdlt::DatetimeInterval`: Have Microsecond Resolution
-----------------------------------------------------------------------
+## BDE 3.1 Highlights
+
+### `bdlt::Time` and `bdlt::DatetimeInterval`: Have Microsecond Resolution
+
 The `bdlt::Time` and `bdlt::DatetimeInterval` classes have been enhanced to
 now provide microsecond resolution.  (Previously, those classes provided
 millisecond resolution.)
@@ -31,7 +26,7 @@ changes that are concomitant with the increased precision:
   decimal places for the time value.  (Previously, three decimal places were
   shown.)
 
-###Related Enhancements: Encoders/Decoders
+### Encoders/Decoders
 
 The encoder/decoder classes for the BER, JSON, and XML protocols can now
 support microsecond resolution (i.e., up to six places to the right of the
@@ -45,13 +40,13 @@ precision depends on the protocol.
 | JSON     |  3 places to the right of the decimal point  |
 | XML      |  6 places to the right of the decimal point  |
 
-###Related Enhancements: `bdld::Datum`
+### `bdld::Datum`
 
 The `bdld::Datum` class now implicitly handles time values with microsecond
 resolution.
 
-`bdlt_calendarutil`
------------------------------------------
+### `bdlt_calendarutil`
+
 The `bdlt_calendarutil` component provides a suite of functions for date
 calculations based on a specified `bdlt::Calendar` object.
 
