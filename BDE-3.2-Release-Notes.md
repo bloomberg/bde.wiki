@@ -14,26 +14,26 @@ This release represents a significant step forward in the support of C++11 libra
 
 ## C++ Enhancements
 
-### 'bsl' Provides all C++11 Standard Library Interfaces
-Our implementation of the standard library (the **'bsl'** namespace) now includes all C++11 interfaces. However, 
+### `bsl` Provides all C++11 Standard Library Interfaces
+Our implementation of the standard library (the `bsl` namespace) now includes all C++11 interfaces. However, 
 support for many features requires support from the underlying native standard library on your platform.
 
-Interfaces that are not supported on all of our build platforms are conditionally visible according to the suite of preprocessor macros provided by the bsls_libraryfeatures component. Typically, each of those macro flags represents one or more library features: e.g., _BSLS_LIBRARYFEATURES_HAS_CPP11_TUPLE_, _BSLS_LIBRARYFEATURES_HAS_CPP11_PAIR_PIECEWISE_CONSTRUCTOR_. The macros have been evaluated for the libraries (platforms, versions) that are generally used in the Bloomberg build environment.
+Interfaces that are not supported on all of our build platforms are conditionally visible according to the suite of preprocessor macros provided by the bsls_libraryfeatures component. Typically, each of those macro flags represents one or more library features: e.g., `BSLS_LIBRARYFEATURES_HAS_CPP11_TUPLE`, `BSLS_LIBRARYFEATURES_HAS_CPP11_PAIR_PIECEWISE_CONSTRUCTOR`. The macros have been evaluated for the libraries (platforms, versions) that are generally used in the Bloomberg build environment.
 
 ### Support for Standard Allocator Propagation Traits
-All **'bsl'** containers now correctly respect the allocator propagation traits of any standard-conforming (template parameter) allocator. This feature is provided for standard-conformance.
+All `bsl` containers now correctly respect the allocator propagation traits of any standard-conforming (template parameter) allocator. This feature is provided for standard-conformance.
 
-### 'bsl::shared_ptr' Constructible from 'bsl::unique_ptr'
-The **'bsl::shared_ptr'** class template now has a constructor that accepts **'bsl::unique_ptr'**.
+### `bsl::shared_ptr` Constructible from `bsl::unique_ptr`
+The `bsl::shared_ptr` class template now has a constructor that accepts `bsl::unique_ptr`.
 
 ### Move Semantics Added
 Move semantics (constructors, assignment) have been added to several classes:
 
-* bdlb::NullableValue
-* bdlb::Variant
-* bslma::ManagedPtr
+* `bdlb::NullableValue`
+* `bdlb::Variant`
+* `bslma::ManagedPtr`
 
-On pre-C++11 platforms, move semantics are emulated using **'bslmf::MovableRef'**.
+On pre-C++11 platforms, move semantics are emulated using `bslmf::MovableRef`.
 
 ### Small Object Optimization
 Objects smaller than the size of a pointer (platform dependent) are now assumed to be bit-wise movable. In the vast majority of cases, this is a silent optimization.
@@ -48,24 +48,24 @@ This optimization will break code that depends on the validity of pointers (or o
 
 ## New Packages
 ### bdlsta
-The new **'bdlsta'** package provides basic statistical computations. Currently, the package is populated with two components:
-* **'bdlsta_moment'** for calculating mean, variance, skew, and kurtosis online
-* **'bdlsta_linefit'** for calculating linear squares line fit online
+The new `bdlsta` package provides basic statistical computations. Currently, the package is populated with two components:
+* `bdlsta_moment` for calculating mean, variance, skew, and kurtosis online
+* `bdlsta_linefit` for calculating linear squares line fit online
 
 ## New Components
 ### bdlcc_cache
 
-The **'bdlcc::Cache'** component provides a fully thread-safe, in-process cache with a configurable eviction policy (e.g., least recently used).
+The `bdlcc_cache` component provides a fully thread-safe, in-process cache with a configurable eviction policy (e.g., least recently used).
 
 ### bdlcc_deque
-The new **'bdlcc::Deque'** class template provides a fully thread-safe double-ended queue (container) based on **'bsl::deque'** and is recommended as a non-interface compatible alternative for the existing **'bdlcc::Queue'**.
+The new `bdlcc::Deque` class template provides a fully thread-safe double-ended queue (container) based on `bsl::deque` and is recommended as a non-interface compatible alternative for the existing `bdlcc::Queue`.
 
-The thread-safety nature of this class requires different usage patterns compared to **'bsl::deque'** and the class has been enhanced accordingly. The manipulator methods (i.e., 'push' and 'pop') are provided in blocking, non-blocking (i.e., 'try'), and timed variants. Push methods block when the size of the queue is at an (advisory) high-water mark. There are also 'push' variants that will force the container past the high-water mark.
+The thread-safety nature of this class requires different usage patterns compared to `bsl::deque` and the class has been enhanced accordingly. The manipulator methods (i.e., 'push' and 'pop') are provided in blocking, non-blocking (i.e., 'try'), and timed variants. Push methods block when the size of the queue is at an (advisory) high-water mark. There are also 'push' variants that will force the container past the high-water mark.
 
-Additionally, one can construct a **'bdlcc::Deque::Proctor'** (or **'bdlcc::Deque::ConstProctor'**) object from a **'bdlcc::Deque'** object, gain exclusive locked access to its underlying **'bsl::deque'**, and then thread-safely access that object. This feature is useful if one wishes to use methods that are not provided directly by **'bdlcc::Deque'** (e.g., operator[], front) or use algorithm functions that can be applied to a **'bsl::deque'** but not a **'bdlcc:Deque'**
- (e.g., bsl::sort, bsl::remove_if).
+Additionally, one can construct a `bdlcc::Deque::Proctor` (or `bdlcc::Deque::ConstProctor`) object from a `bdlcc::Deque` object, gain exclusive locked access to its underlying bsl::deque`, and then thread-safely access that object. This feature is useful if one wishes to use methods that are not provided directly by `bdlcc::Deque` (e.g., operator[], front) or use algorithm functions that can be applied to a `bsl::deque` but not a `bdlcc:Deque`
+ (e.g., `bsl::sort`, `bsl::remove_if`).
 
 ### bslmt_readerwritermutex
 
-This new component provides the ***'bslmt::ReaderWriterMutex'** class, a mechanism providing multi-reader/single-writer synchronization to a shared resource. The **'bslmt::ReaderWriterMutex'** implementation is not reader-biased whereas the existing **'bslmt::RWMutex'** class, now **DEPRECATED**, could starve writers in favor of readers.
+This new component provides the `bslmt::ReaderWriterMutex` class, a mechanism providing multi-reader/single-writer synchronization to a shared resource. The `bslmt::ReaderWriterMutex` implementation is not reader-biased whereas the existing `bslmt::RWMutex` class, now **DEPRECATED**, could starve writers in favor of readers.
 
