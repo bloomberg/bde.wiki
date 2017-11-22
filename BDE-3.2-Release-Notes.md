@@ -1,4 +1,4 @@
-# BDE 3.2: Release Notes
+# BDE 3.2 Release Notes
 
 * [Schedule](#schedule)
 * [BDE 3.2 Highlights](#bde-32-highlights)
