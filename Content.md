@@ -1,1 +1,1 @@
-# [Home] (https://github.com/bloomberg/bde/wiki)
+# [Home](#https://github.com/bloomberg/bde/wiki)
