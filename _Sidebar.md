@@ -10,3 +10,5 @@
 * [Getting Started](https://github.com/bloomberg/bde/wiki/Getting-Started)
 * [Coding Standards](https://github.com/bloomberg/bde/wiki/Introduction-to-BDE-Coding-Standards)
 * [BSL and STL](https://github.com/bloomberg/bde/wiki/BSL-and-STL)
+* [Physical Code Organization](https://github.com/bloomberg/bde/wiki/Physical-Code-Organization)
+* [Library Documentation](http://bloomberg.github.com/bde)
