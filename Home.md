@@ -105,31 +105,7 @@ reading on its own (without `doxygen`).
 Community Involvement
 =====================
 One of our goals in publishing BDE is to encourage others to use these tools and adopt them
-in their software development processes. In the next few weeks, we'll be making various community tools available, including
-discussion forums/mailing lists, continuous integration infrastructure, and we'll be answering BDE questions on Stack Overflow
-to begin building a knowledge base to help new users of BDE get started with their projects.
-
-In addition, we're excited to see what the community of developers who want to help improve and extend BDE can bring to the equation.
-If you are interested in contributing to BDE itself, see [Contributing to BDE](wiki/Contributing-to-BDE) to get started.
-
-To request an account for our phabricator instance, https://review.openbloomberg.com, just ask on any issue or pull request.
-
-Future Plans
-============
-Development of BDE began in 2001, and it has been in production use for over a decade.
-BSL is the lowest level BDE library, but as we review higher level libraries
-(ensuring they are up to date with our coding standards) additional libraries
-will be made available with an open-source license.  Some features of these
-additional libraries include:
-
-* Date, time, and calendar types.
-* Cross-platform multi-threading & synchronization primitives.
-* Efficient thread pools, event schedulers, and thread-safe container types.
-* Network channel pools and session pools.
-* Logging infrastructure.
-
-Our immediate focus is an extended date (and time) facility along with
-additional memory-allocators, which we aim to provide in 2014.
+in their software development processes.  If you are interested in contributing to BDE itself, see [Contributing to BDE](wiki/Contributing-to-BDE) to get started.
 
 Questions, Comments, and Feedback
 ===============================
