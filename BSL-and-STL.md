@@ -1,6 +1,6 @@
-#BSL and STL
+# BSL and STL
 
-##BSL's STL Compatibility and Interoperability
+## BSL's STL Compatibility and Interoperability
 
 The `bsl` package group provides containers (and other facilities) that
 parallel many of those in the Standard Template Library (STL), providing
@@ -127,7 +127,7 @@ in BSL into namespace `bsl`.  For example, one could
 and then refer to `bsl::cout` and `bsl::endl`, even though the `bsl` library
 doesn't implement iostreams.
 
-##BSL as an STL Replacement
+## BSL as an STL Replacement
 
 We also support a legacy build mode where the `bsl` components are included via
 STL header names.  If you define `BSL_OVERRIDES_STD` on your compilation
