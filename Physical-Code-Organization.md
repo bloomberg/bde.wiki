@@ -1,4 +1,4 @@
-#Physical Code Organization
+# Physical Code Organization
 
 The code in BDE is structured in three different levels of physical
 aggregation:
@@ -18,7 +18,7 @@ by Addison-Wesley.  Additional information about physical design and
 large-scale C++ development can be found in _Large-Scale C++ Software
 Design_ by John Lakos, published in 1996 by Addison-Wesley.
 
-##Components
+## Components
 
 A *component* is the lowest level of physical aggregation in the BDE code
 base.  Each component consists of a header (`.h`) file and its (possibly
@@ -31,7 +31,7 @@ class-level design, components provide the "real estate" on which to
 encapsulate closely related logical entities while admitting consideration of
 essential physical http://github.com/bloomberg/bde/issues that routinely impact design decisions.
 
-###Component Design Rules
+### Component Design Rules
 
 1. Cyclic physical dependencies among components are not permitted.
 
@@ -84,7 +84,7 @@ scoped by the package namespace, must incorporate as a prefix the entire
     `'+'` in a package name often indicates such externally driven naming
     exceptions.
 
-####Component Design Guidelines
+#### Component Design Guidelines
 
 1. The `.h` file of each component should contain only those `#include`
 directives (and forward class declarations) necessary to ensure that the
@@ -118,7 +118,7 @@ component:
        scoped guard class for a much larger subsystem (e.g., a lock, a logger)
        which simply manages ownership via RAII.
 
-##Packages
+## Packages
 
 A large program can span many developers, several layers of management, and
 even multiple geographic sites.  The physical structure of our system will
@@ -137,7 +137,7 @@ nominally cohesive.  In these ways, packages enable designers to capture and
 reflect, in source code, important architectural information not easily
 expressed in terms of components alone.
 
-###Package Design Rules
+### Package Design Rules
 
 1. The *name* of each package is unique throughout the enterprise.
 
@@ -162,7 +162,7 @@ file; all non-member inline-function and function-template definitions in a
 `.h` file reside outside the package namespace (but inside the enterprise-wide
 namespace).
 
-##Package Groups
+## Package Groups
 
 Our ability to aggregate components effectively is essential to our
 development process.  Packages are an important architectural entity, but
@@ -185,7 +185,7 @@ which to depend.  This rule will come into effect later on, as more parts of
 the system get released - all other package groups will depend (at least) on
 `bsl`.)
 
-###Package Group Design Rules
+### Package Group Design Rules
 
 1. Anticipated *allowed* (direct) *dependencies* of each package group are
 stated explicitly.
