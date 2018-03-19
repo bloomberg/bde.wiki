@@ -153,10 +153,7 @@ explicitly.
 components is also be nested within a single, overarching enterprise-wide
 namespace.
 
-6. We avoid any use of the C++ `namespace` construct except for the
-enterprise-wide namespace and directly nested package namespaces.
-
-7. Only classes, `struct`s, inline *member* functions, and *member* function
+6. Only classes, `struct`s, inline *member* functions, and *member* function
 templates are *defined* in package namespace scope in a component's `.h`
 file; all non-member inline-function and function-template definitions in a
 `.h` file reside outside the package namespace (but inside the enterprise-wide
