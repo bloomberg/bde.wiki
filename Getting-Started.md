@@ -5,7 +5,7 @@
 * BDE's waf build system from
   [BDE Tools repository](https://github.com/bloomberg/bde-tools), which has
   been set up following the instructions from
-  [this wiki page](http://github.com/bloomberg/bde-tools/wiki/Waf-Build#prerequisites).
+  [bde-tools waf documentation](http://bloomberg.github.io/bde-tools/waf.html).
 
 * A supported C++ toolchain, including compiler, preprocessor, linker
 
