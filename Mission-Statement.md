@@ -1,6 +1,6 @@
-#Mission Statement
+# Mission Statement
 
-#Mission
+# Mission
 
 BDE’s mission is to raise the bar for what should be expected of reusable
 software. We believe that software ought to be designed, documented, and tested
@@ -12,7 +12,7 @@ enlist the help of other like-minded software engineers in advancing a
 world-class platform suitable for large-scale, industrial software product
 development.
 
-#Where We Fit In
+# Where We Fit In
 
 Our BDE library software and supporting tools are intended for practical use by
 professional software developers in large-scale commercial applications on a
