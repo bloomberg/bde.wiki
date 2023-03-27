@@ -55,7 +55,7 @@ features of the rest of BSL.  Some of the highlights of BSL include:
 * A modular system for defining hash functions
   * Based on [C++ ISO Proposal N3980](http://isocpp.org/files/papers/n3980.html)
   * Enhances the C++ standard defined mechanism for defining hash functions
-  * See [bslh](https://github.com/bloomberg/bde/blob/master/groups/bsl/bslh/doc/bslh.txt)
+  * See [bslh](https://bloomberg.github.io/bde-resources/doxygen/bde_api_prod/group__bslh.html)
 
 * A facility for testing generic container instantiations with a range of troublesome types
     * (see [`bsltf`](https://bloomberg.github.io/bde-resources/doxygen/bde_api_prod/group__bsltf.html))
