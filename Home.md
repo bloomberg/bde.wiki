@@ -42,7 +42,7 @@ features of the rest of BSL.  Some of the highlights of BSL include:
 * Support for runtime polymorphic memory allocators
     * Provides more efficient application-specific memory-allocation behavior.
     * Provides facilities for testing memory allocation.
-    * (see [`bslma`](http://bloomberg.github.com/bde/group__bslma.html))
+    * (see [`bslma`](https://bloomberg.github.io/bde-resources/doxygen/bde_api_prod/group__bslma.html))
 
 * Enhanced type trait support and trait-aware container facilities
     * Provides for efficient move semantics (similar to to C++11 move-semantics)
