@@ -1,6 +1,6 @@
 BDE Standard Library
 ====================
-* [Online Library Documentation](http://bloomberg.github.com/bde)
+* [Online Library Documentation](http://bloomberg.github.io/bde)
 * [Quick-Start Guide](wiki/Getting-Started)
 
 What is BDE?
