@@ -42,15 +42,15 @@ features of the rest of BSL.  Some of the highlights of BSL include:
 * Support for runtime polymorphic memory allocators
     * Provides more efficient application-specific memory-allocation behavior.
     * Provides facilities for testing memory allocation.
-    * (see [`bslma`](https://bloomberg.github.io/bde-resources/doxygen/bde_api_prod/group__bslma.html))
+    * See [`bslma`](https://bloomberg.github.io/bde-resources/doxygen/bde_api_prod/group__bslma.html)
 
 * Enhanced type trait support and trait-aware container facilities
     * Provides for efficient move semantics (similar to to C++11 move-semantics)
-    * (see [`bslmf`](https://bloomberg.github.io/bde-resources/doxygen/bde_api_prod/group__bslmf.html))
+    * See [`bslmf`](https://bloomberg.github.io/bde-resources/doxygen/bde_api_prod/group__bslmf.html)
 
 * Support for defensive programming through a configurable assert facility
     * Support for testing those defensive checks ("negative testing")
-    * (see [`bsls_assert`](https://bloomberg.github.io/bde-resources/doxygen/bde_api_prod/group__bsls__assert.html) and [`bsls_asserttest`](https://bloomberg.github.io/bde-resources/doxygen/bde_api_prod/group__bsls__asserttest.html))
+    * See [`bsls_assert`](https://bloomberg.github.io/bde-resources/doxygen/bde_api_prod/group__bsls__assert.html) and [`bsls_asserttest`](https://bloomberg.github.io/bde-resources/doxygen/bde_api_prod/group__bsls__asserttest.html)
 
 * A modular system for defining hash functions
   * Based on [C++ ISO Proposal N3980](http://isocpp.org/files/papers/n3980.html)
@@ -58,10 +58,10 @@ features of the rest of BSL.  Some of the highlights of BSL include:
   * See [bslh](https://bloomberg.github.io/bde-resources/doxygen/bde_api_prod/group__bslh.html)
 
 * A facility for testing generic container instantiations with a range of troublesome types
-    * (see [`bsltf`](https://bloomberg.github.io/bde-resources/doxygen/bde_api_prod/group__bsltf.html))
+    * See [`bsltf`](https://bloomberg.github.io/bde-resources/doxygen/bde_api_prod/group__bsltf.html)
 
 * Implementations of basic atomic operations with flexible memory semantics
-    * (see [`bsls_atomic`](https://bloomberg.github.io/bde-resources/doxygen/bde_api_prod/group__bsls__atomic.html))
+    * See [`bsls_atomic`](https://bloomberg.github.io/bde-resources/doxygen/bde_api_prod/group__bsls__atomic.html)
 
 The BDE Development Library (BDL)
 ---------------------------------
@@ -72,10 +72,10 @@ file system utilities.  The current highlights of BDL include:
 
 * Value types and utilities for manipulating dates and times.
   * Of particular note [bdlt::Date](https://github.com/bloomberg/bde/blob/master/groups/bdl/bdlt/bdlt_date.h), [bdlt::Datetime](https://github.com/bloomberg/bde/blob/master/groups/bdl/bdlt/bdlt_datetime.h), [bdlt::CurrentTime](https://github.com/bloomberg/bde/blob/master/groups/bdl/bdlt/bdlt_currenttime.h)
-  * See [bdlt](https://github.com/bloomberg/bde/blob/master/groups/bdl/bdlt/doc/bdlt.txt)
+  * See [bdlt](https://bloomberg.github.io/bde-resources/doxygen/bde_api_prod/group__bdlt.html)
 
 * Additional concrete implementations of the allocator interface defined in BSL
-    * (see [`bdlma`](https://bloomberg.github.io/bde-resources/doxygen/bde_api_prod/group__bdlma.html))
+    * See [`bdlma`](https://bloomberg.github.io/bde-resources/doxygen/bde_api_prod/group__bdlma.html)
 
 * Value types and utilities that support decimal floating point arithmetic (IEEE754-2008) (see [`bdldfp`](https://bloomberg.github.io/bde-resources/doxygen/bde_api_prod/group__bdldfp.html) and [`bdldfp_decimal`](https://bloomberg.github.io/bde-resources/doxygen/bde_api_prod/group__bdldfp__decimal.html))
     * These types are is useful where exact representations of decimal fractions are required (e.g., financial transactions). 
