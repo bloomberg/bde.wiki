@@ -2,19 +2,16 @@
 
 ### Prerequisites ###
 
-* BDE's waf build system from
+* BDE's build system from
   [BDE Tools repository](https://github.com/bloomberg/bde-tools), which has
   been set up following the instructions from
-  [bde-tools waf documentation](http://bloomberg.github.io/bde-tools/tutorials.html#use-waf-to-build-bde).
+  [bde-tools documentation](https://bloomberg.github.io/bde-tools/).
 
 * A supported C++ toolchain, including compiler, preprocessor, linker
 
 #### Operating Systems and Compilers #####
 
 See [Supported Platforms](Supported-Platforms)
-
-See [Caveats](#caveats) for:
-* [RHEL 5](#rhel-5)
 
 ### Build Requirements ###
 
@@ -27,114 +24,53 @@ consume 4GB (or more) of RAM at its peak.
 
 ### Basic Build ###
 
-BDE uses a build system based on [waf](http://code.google.com/p/waf). Building
-software with waf works in two steps: First you configure the source code, and
-then you build it. (This two-step process will feel familiar to users of
-autoconf.) Waf can build libraries directly, or it generate project files for
-Visual Studio or Xcode.
+BDE uses a build system based on [CMake](https://cmake.org/). Building
+software with CMake works in two steps: First you configure the source code, and
+then you build it. 
 
-The waf based build system is located in the
+The CMake based build system is located in the
 [BDE Tools](https://github.com/bloomberg/bde-tools/) repository, which must be
 set up before the build system can be used:
 
-1. Make sure that python 2.6 - 2.7 are installed on the system.
+1. Make sure that python 3.5 - 3.10 are installed on the system.
 2. Download [BDE Tools](https://github.com/bloomberg/bde-tools/) and add the
    path `<bde_tools_repo_root>/bin` to the system `PATH` environment
-   variable. Make sure the first `waf` command found in `PATH` is a script from that path.
+   variable. 
 
-
-Once the waf based build system has been set up. The following commands can be
+Once the BDE build system has been set up. The following commands can be
 used to configure and build the BDE repository:
 
 1. From the root of this source repository, run:
 
    ```shell
-   waf configure
+   eval `bbs_build_env -u dbg_64_cpp17`
+   bbs_build configure
    ```
 
 2. To build the libraries, but not the test drivers, run:
 
    ```shell
-   waf build
+   bbs_build build
    ```
 
    To also build the test drivers, run:
 
    ```shell
-   waf build --test build
+   bbs_build build --test build
    ```
 
    To build and run the test drivers, run:
 
    ```shell
-   waf build --test run
+   bbs_build build --test run
    ```
-
-### Waf Build Commands ###
-The waf commands are executed with the following syntax:
-
-```shell
-waf [command] [options]
-```
-
-The waf based build tool provides the following commands:
-
-* `configure`
-
-    Configure the source code for the specified options on the current
-    system. This command must be run before building the libraries.
-
-* `build`
-
-    Build the source code using the previously configured options.
-
-* `install`
-
-    Install the libraries (including the associated pkg-config and header
-    files).
-
-* `clean`
-
-    Remove all build artifacts (object and library files).
-
-* `distclean`
-
-    Remove the build output directory.
-
-* `msvs`
-
-    Generate a Visual Studio 2010 solution file.
-
-* `msvs2008`
-
-    Generate a Visual Studio 2008 solution file.
-
-* `xcode`
-
-    Generate an Xcode project file.
-
-You can view the list of options available for each command by running:
-```shell
-waf --hep
-```
 
 ### Detailed Build Instructions ###
 
-For detailed descriptions of commands and build options available for the waf
-based build system, please see the relevant wiki page from the bde-tools
+For detailed descriptions of commands and build options available for the
+BDE build system, please see the relevant wiki page from the bde-tools
 repository:
-[Waf-Based Build System](http://github.com/bloomberg/bde-tools/wiki/Waf-Build)
-
-
-## Caveats ##
-
-#### RHEL 5 ####
-
-RHEL (Red Hat Enterprise Linux) 5 includes Python 2.4.x, which is too old to be
-able to run waf to generate the BDE build system. Python 2.6 can be installed
-from the "Extra Packages for Enterprise Linux" (EPEL) repository to satisfy
-this requirement. In the command box above where waf is executed, the builder
-will need to execute the script using python26 instead of just python.
+[CMake Build System](https://bloomberg.github.io/bde-tools/)
 
 ## Known Issues ##
 
