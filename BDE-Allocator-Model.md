@@ -42,6 +42,8 @@ The [`bslma_allocator`](http://github.com/bloomberg/bde/blob/master/groups/bsl/b
     template <typename TYPE>
     void someFunction(bslma::Allocator *basicAllocator)
     {
+        BSLS_ASSERT(basicAllocator);
+
         TYPE *object = new (*basicAllocator) TYPE(...);
 
         // Process 'object'
@@ -49,6 +51,22 @@ The [`bslma_allocator`](http://github.com/bloomberg/bde/blob/master/groups/bsl/b
         basicAllocator->deleteObject(object);
     }
 ```
+
+In many interfaces, the specified 'basicAllocator' is allowed to default to `0` to indicate that the the default allocator should be used:
+```c++
+    template <typename TYPE>
+    void someOtherFunction(bslma::Allocator *basicAllocator = 0)
+    {
+        bslma::Allocator *allocator_p = bslma::Default::allocator(basicAllocator);
+        TYPE *object = new (*allocator_p) TYPE(...);
+
+        // Process 'object'
+
+        allocator_p->deleteObject(object);
+    }
+```
+
+Notice the use of the `bslma::Default::allocator` utility function that when passed `0`, it returns the default allocator, and otherwise returns the given `basicAllocator`.
 
 A larger example of how to use this syntax is [here](http://github.com/bloomberg/bde/blob/master/samples/object_pool/pkg_objectpool.h).
 
@@ -76,7 +94,7 @@ Three derived allocators are provided in the [`bslma`](http://github.com/bloombe
 
 * [`TestAllocator`](http://github.com/bloomberg/bde/blob/master/groups/bsl/bslma/bslma_testallocator.h#L299): This class provides an instrumented memory allocator that uses global functions `std::malloc` and `std::free` for allocations and deallocations, respectively. Instances of this class allow users to track memory usage and test the allocation behavior of objects. Refer to the [`bslma_testallocator`](http://github.com/bloomberg/bde/blob/master/groups/bsl/bslma/bslma_testallocator.h) component for more information.
 
-## 'bdlma::ManagedAllocator' protocol
+## `bdlma::ManagedAllocator` protocol
 
 The [`bdlma::ManagedAllocator`](http://github.com/bloomberg/bde/blob/master/groups/bdl/bdlma/bdlma_managedallocator.h#L345), introduces a new allocator [protocol](http://bloomberg.github.io/bde/group__bsldoc__glossary.html#3.1.13), that derives from and extends the [`bslma::Allocator`](http://github.com/bloomberg/bde/blob/master/groups/bsl/bslma/bslma_allocator.h#L398) [protocol](http://bloomberg.github.io/bde/group__bsldoc__glossary.html#3.1.13) by adding a method to release all allocated memory at once.  Derived implementations of this [protocol](http://bloomberg.github.io/bde/group__bsldoc__glossary.html#3.1.13) can be used for allocating temporary memory and can be made efficient by skipping the deallocation of individual memory blocks. 
 
