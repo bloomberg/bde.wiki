@@ -66,7 +66,7 @@ In many interfaces, the specified `basicAllocator` is allowed to default to `0` 
     }
 ```
 
-Notice the use of the `bslma::Default::allocator` utility function that when passed `0`, it returns the default allocator, and otherwise returns the given `basicAllocator`.
+Notice the use of the `bslma::Default::allocator` utility function that, when passed `0`, returns the default allocator, and otherwise returns the given `basicAllocator`.
 
 A larger example of how to use this syntax is [here](http://github.com/bloomberg/bde/blob/master/samples/object_pool/pkg_objectpool.h).
 
