@@ -98,7 +98,7 @@ Some other introductory material includes:
 One of the key elements of the BDE libraries is the extensive header
 (i.e., component-level) documentation. Doxygen for BDE can be
 found here:
-[Online Library Documentation](http://bloomberg.github.com/bde),
+[Online Library Documentation](https://bloomberg.github.io/bde/),
 although the documentation in the headers themselves is intended for
 reading on its own (without `doxygen`).
 
