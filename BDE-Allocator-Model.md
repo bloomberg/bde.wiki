@@ -52,7 +52,7 @@ The [`bslma_allocator`](http://github.com/bloomberg/bde/blob/master/groups/bsl/b
     }
 ```
 
-In many interfaces, the specified 'basicAllocator' is allowed to default to `0` to indicate that the the default allocator should be used:
+In many interfaces, the specified `basicAllocator` is allowed to default to `0` to indicate that the the default allocator should be used:
 ```c++
     template <typename TYPE>
     void someOtherFunction(bslma::Allocator *basicAllocator = 0)
